@@ -17,27 +17,29 @@
 
 | Day | Date | Post 1 | Post 2 | Post 3 |
 |---|---|---|---|---|
-| D01 | Thu Dec 18 | D01-1 We Noticed: every December PR box, translated [S9, **P04**] | D01-2 Small Print: kinda chic to go to bed with clean skin [S11, **P14**] | D01-3 Then / Now: the 2014 bathroom selfie [S3, **P05**] |
-| D02 | Fri Dec 19 | D02-1 Keep Smiling: last office day of the year [S4] | D02-2 0%: getting ready for the holiday party he was not supposed to be at [S2, **P03**] | D02-3 Small Print: Dear Santa, I'm a size... [S11] |
-| D03 | Sat Dec 20 | D03-1 Skin Wrapped 2026 [S1, **P01**] | D03-2 BFRE Picks, week 1: the last Saturday before Christmas [S8] | D03-3 This is the whole brand (the honest product video) [Direct] |
-| D04 | Sun Dec 21 | D04-1 Small Print: my mist sounded weird this morning [S11] | D04-2 Keep Smiling: family dinner edition [S4, **P02**] | D04-3 Editorial: 4:47pm, the longest night of the year [Aspirational] |
-| D05 | Mon Dec 22 | D05-1 Anonymous ep. 1: the $68 serum as hand cream [S5, **P12**] | D05-2 Comments Dept. ep. 1: "respectfully, isn't it just overpriced water?" [S10, **P11**] | D05-3 Small Print: exactly the legal limit [S11] |
-| D06 | Tue Dec 23 | D06-1 The Basket: for the friend who says she's "fine" [S12, **P06**] | D06-2 Walking into my childhood home in slow motion [Lifestyle, trend adoption] | D06-3 Behind the Bottle ep. 1: we're a private-label brand, here's what that means [S7] |
-| D07 | Wed Dec 24 | D07-1 Keep Smiling: the Christmas Eve table [S4] | D07-2 Small Print: 7:58am, before I go downstairs [S11] | D07-3 Then / Now: Christmas Eve, couldn't sleep [S3] |
-| D08 | Thu Dec 25 | D08-1 Editorial poster: from the only brand not telling you to glow today [Aspirational] | D08-2 Anonymous ep. 2: the regifted set [S5] | D08-3 Editorial: the 4pm nap, a Hard Copy spread [Aspirational] |
-| D09 | Fri Dec 26 | D09-1 We Noticed: things beauty brands say vs what they mean (we're a beauty brand) [S9] | D09-2 Sleepover, the pilot [S6, **P13**] | D09-3 Comments Dept. ep. 2: "is it a mist or a setting spray?" [S10/S7, **P08**] |
-| D10 | Sat Dec 27 | D10-1 BFRE Picks: five films where the getting-ready scene is the best scene [S8, **P15**] | D10-2 Small Print: and with that, the 2026 season has come to a close (empties) [S11] | D10-3 The Basket: for the friend who hosted [S12] |
-| D11 | Sun Dec 28 | D11-1 Then / Now: all the girls I'm not anymore [S3] | D11-2 Behind the Bottle: the evaporation argument, conceded and answered [S7, **P10**] | D11-3 Keep Smiling: dead week, the relatives are still here [S4] |
-| D12 | Mon Dec 29 | D12-1 Comments Dept. ep. 3: "will it work over makeup?" [S10] | D12-2 Behind the Bottle: what a 100 mL mist actually costs [S7, **P09**] | D12-3 Three moments we use it, and one we haven't tested [Direct] |
-| D13 | Tue Dec 30 | D13-1 Your makeup isn't mid, your prep is [S2/S7, **P07**] | D13-2 The Receipt: getting ready for New Year's Eve [S1] | D13-3 Anonymous ep. 3: the New Year's Eve plus-one [S5] |
-| D14 | Wed Dec 31 | D14-1 0%: getting ready for a New Year's Eve I agreed to in October [S2] | D14-2 Small Print: kinda chic to go into the new year with the same face [S11] | D14-3 BEFORE, issue 01: the zine [S8 monthly carousel] |
-| D15 | Thu Jan 1 | D15-1 Small Print: nothing reset at midnight [S11] | D15-2 Behind the Bottle: what even is a prebiotic for skin? [S7] | D15-3 We Noticed: January 1, every beauty brand, translated [S9] |
+| D01 | Fri Dec 18 | D01-1 We Noticed: every December PR box, translated [S9, **P04**] | D01-2 Small Print: kinda chic to go to bed with clean skin [S11, **P14**] | D01-3 Then / Now: the 2014 bathroom selfie [S3, **P05**] |
+| D02 | Sat Dec 19 | D02-1 Keep Smiling: last office day of the year [S4] | D02-2 0%: getting ready for the holiday party he was not supposed to be at [S2, **P03**] | D02-3 Small Print: Dear Santa, I'm a size... [S11] |
+| D03 | Sun Dec 20 | D03-1 Skin Wrapped 2026 [S1, **P01**] | D03-2 BFRE Picks, week 1: the last Saturday before Christmas [S8] | D03-3 This is the whole brand (the honest product video) [Direct] |
+| D04 | Mon Dec 21 | D04-1 Small Print: my mist sounded weird this morning [S11] | D04-2 Keep Smiling: family dinner edition [S4, **P02**] | D04-3 Editorial: 4:47pm, the longest night of the year [Aspirational] |
+| D05 | Tue Dec 22 | D05-1 Anonymous ep. 1: the $68 serum as hand cream [S5, **P12**] | D05-2 Comments Dept. ep. 1: "respectfully, isn't it just overpriced water?" [S10, **P11**] | D05-3 Small Print: exactly the legal limit [S11] |
+| D06 | Wed Dec 23 | D06-1 The Basket: for the friend who says she's "fine" [S12, **P06**] | D06-2 Walking into my childhood home in slow motion [Lifestyle, trend adoption] | D06-3 Behind the Bottle ep. 1: we're a private-label brand, here's what that means [S7] |
+| D07 | Thu Dec 24 | D07-1 Keep Smiling: the Christmas Eve table [S4] | D07-2 Small Print: 7:58am, before I go downstairs [S11] | D07-3 Then / Now: Christmas Eve, couldn't sleep [S3] |
+| D08 | Fri Dec 25 | D08-1 Editorial poster: from the only brand not telling you to glow today [Aspirational] | D08-2 Anonymous ep. 2: the regifted set [S5] | D08-3 Editorial: the 4pm nap, a Hard Copy spread [Aspirational] |
+| D09 | Sat Dec 26 | D09-1 We Noticed: things beauty brands say vs what they mean (we're a beauty brand) [S9] | D09-2 Sleepover, the pilot [S6, **P13**] | D09-3 Comments Dept. ep. 2: "is it a mist or a setting spray?" [S10/S7, **P08**] |
+| D10 | Sun Dec 27 | D10-1 BFRE Picks: five films where the getting-ready scene is the best scene [S8, **P15**] | D10-2 Small Print: and with that, the 2026 season has come to a close (empties) [S11] | D10-3 The Basket: for the friend who hosted [S12] |
+| D11 | Mon Dec 28 | D11-1 Then / Now: all the girls I'm not anymore [S3] | D11-2 Behind the Bottle: the evaporation argument, conceded and answered [S7, **P10**] | D11-3 Keep Smiling: dead week, the relatives are still here [S4] |
+| D12 | Tue Dec 29 | D12-1 Comments Dept. ep. 3: "will it work over makeup?" [S10] | D12-2 Behind the Bottle: what a 100 mL mist actually costs [S7, **P09**] | D12-3 Three moments we use it, and one we haven't tested [Direct] |
+| D13 | Wed Dec 30 | D13-1 Your makeup isn't mid, your prep is [S2/S7, **P07**] | D13-2 The Receipt: getting ready for New Year's Eve [S1] | D13-3 Anonymous ep. 3: the New Year's Eve plus-one [S5] |
+| D14 | Thu Dec 31 | D14-1 0%: getting ready for a New Year's Eve I agreed to in October [S2] | D14-2 Small Print: kinda chic to go into the new year with the same face [S11] | D14-3 BEFORE, issue 01: the zine [S8 monthly carousel] |
+| D15 | Fri Jan 1 | D15-1 Small Print: nothing reset at midnight [S11] | D15-2 Behind the Bottle: what even is a prebiotic for skin? [S7] | D15-3 We Noticed: January 1, every beauty brand, translated [S9] |
 
 Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), Beauty culture (B), Educational skincare (Ed), Aspirational editorial (A), Direct product (D).
 
 ---
 
-## Day 1, Thursday December 18 (launch day; last full office week; zero followers)
+**Weekday note (added at review).** December 18, 2026 is a Friday and January 1, 2027 is a Friday; the day headers and overview table carry the corrected weekdays. Three slots were written against the earlier assumption and read better moved: run D02-1 (last office day) on Day 1, Friday Dec 18, swapping with D01-1 (We Noticed, no weekday dependency, still inside its window); run D03-2 (the last Saturday before Christmas) on Day 2, Saturday Dec 19, swapping with D02-3; D10-1 (BFRE Picks) now lands on a Sunday, which is acceptable for a stills carousel. All Priority 15 deadlines still hold.
+
+## Day 1, Friday December 18 (launch day; last full office week; zero followers)
 
 ### D01-1 We Noticed: every December PR box, translated
 - **Post ID and title:** D01-1, "every December PR box, translated." Series: S9 We Noticed. **P04.** Pillar: Entertainment (E).
@@ -83,7 +85,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 2, Friday December 19 (last office day for many; holiday party night)
+## Day 2, Saturday December 19 (last office day for many; holiday party night)
 
 ### D02-1 Keep Smiling: last office day of the year
 - **Post ID and title:** D02-1, "last office day of the year." Series: S4 Keep Smiling. Pillar: Entertainment (E).
@@ -129,7 +131,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 3, Saturday December 20 (last Saturday before Christmas; Wrapped recap culture still live)
+## Day 3, Sunday December 20 (last Saturday before Christmas; Wrapped recap culture still live)
 
 ### D03-1 Skin Wrapped 2026
 - **Post ID and title:** D03-1, "Skin Wrapped 2026." Series: S1 The Receipt. **P01.** Pillar: Entertainment (E).
@@ -175,7 +177,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 4, Sunday December 21 (winter solstice; earliest sunsets; Panem's last safe day)
+## Day 4, Monday December 21 (winter solstice; earliest sunsets; Panem's last safe day)
 
 ### D04-1 Small Print: my mist sounded weird this morning
 - **Post ID and title:** D04-1, "my mist sounded weird this morning." Series: S11 Small Print. Pillar: Entertainment (E).
@@ -221,7 +223,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 5, Monday December 22 (last-minute shopping; airports; the question box has had four days)
+## Day 5, Tuesday December 22 (last-minute shopping; airports; the question box has had four days)
 
 ### D05-1 Anonymous ep. 1: the $68 serum as hand cream
 - **Post ID and title:** D05-1, "anonymous: my roommate has been using my $68 serum as hand cream." Series: S5 Anonymous. **P12.** Pillar: Female lifestyle (L).
@@ -267,7 +269,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 6, Tuesday December 23 (arrival day; the basket gets built; the first trust episode)
+## Day 6, Wednesday December 23 (arrival day; the basket gets built; the first trust episode)
 
 ### D06-1 The Basket: for the friend who says she's "fine"
 - **Post ID and title:** D06-1, "a brr basket for the friend who says she's 'fine.'" Series: S12 The Basket. **P06.** Pillar: Female lifestyle (L).
@@ -313,7 +315,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 7, Wednesday December 24, Christmas Eve
+## Day 7, Thursday December 24, Christmas Eve
 
 ### D07-1 Keep Smiling: the Christmas Eve table
 - **Post ID and title:** D07-1, "the Christmas Eve table, a transcript." Series: S4 Keep Smiling. Pillar: Entertainment (E).
@@ -359,7 +361,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 8, Thursday December 25, Christmas Day (low effort, high scroll, nothing to sell)
+## Day 8, Friday December 25, Christmas Day (low effort, high scroll, nothing to sell)
 
 ### D08-1 Editorial poster: from the only brand not telling you to glow today
 - **Post ID and title:** D08-1, "merry christmas from the only brand not telling you to glow today." Aspirational editorial (A), typographic.
@@ -405,7 +407,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 9, Friday December 26 (dead week begins; holiday audio dominance ends; sleepovers)
+## Day 9, Saturday December 26 (dead week begins; holiday audio dominance ends; sleepovers)
 
 ### D09-1 We Noticed: things beauty brands say vs what they mean (we're a beauty brand)
 - **Post ID and title:** D09-1, "things beauty brands say vs what they mean. we're a beauty brand." Series: S9 We Noticed. Pillar: Entertainment (E).
@@ -451,7 +453,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 10, Saturday December 27 (recap-template season; empties; the second basket)
+## Day 10, Sunday December 27 (recap-template season; empties; the second basket)
 
 ### D10-1 BFRE Picks: five films where the getting-ready scene is the best scene
 - **Post ID and title:** D10-1, "five films where the getting-ready scene is the best scene, and I'll die on this hill." Series: S8 BFRE Picks. **P15.** Pillar: Beauty culture (B).
@@ -497,7 +499,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 11, Sunday December 28 (year-end reflection peaks; the evaporation episode)
+## Day 11, Monday December 28 (year-end reflection peaks; the evaporation episode)
 
 ### D11-1 Then / Now: all the girls I'm not anymore
 - **Post ID and title:** D11-1, "all the girls I'm not anymore, an inventory." Series: S3 Then / Now (inventory lane). Pillar: Female lifestyle (L).
@@ -543,7 +545,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 12, Monday December 29 (post-Christmas spending reflection; the cost episode; the pinned how-to)
+## Day 12, Tuesday December 29 (post-Christmas spending reflection; the cost episode; the pinned how-to)
 
 ### D12-1 Comments Dept. ep. 3: "will it work over makeup?"
 - **Post ID and title:** D12-1, "will it work over makeup?" Series: S10 Comments Dept. Pillar: Beauty culture (B).
@@ -589,7 +591,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 13, Tuesday December 30 (the day before the night before; prep content lands)
+## Day 13, Wednesday December 30 (the day before the night before; prep content lands)
 
 ### D13-1 Your makeup isn't mid, your prep is
 - **Post ID and title:** D13-1, "your makeup isn't mid. your prep is. the ten-second patchy-foundation fix." Series: S2 0% (Before), shared with S7. **P07.** Pillar: Beauty culture (B).
@@ -635,7 +637,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 14, Wednesday December 31, New Year's Eve
+## Day 14, Thursday December 31, New Year's Eve
 
 ### D14-1 0%: getting ready for a New Year's Eve I agreed to in October
 - **Post ID and title:** D14-1, "0%: getting ready for a new year's eve I agreed to in october." Series: S2 0% (Before). Pillar: Beauty culture (B).
@@ -681,7 +683,7 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 
 ---
 
-## Day 15, Thursday January 1, 2027 (the reset day; the account refuses the reset)
+## Day 15, Friday January 1, 2027 (the reset day; the account refuses the reset)
 
 ### D15-1 Small Print: nothing reset at midnight
 - **Post ID and title:** D15-1, "happy new year. nothing about your skin reset at midnight." Series: S11 Small Print. Pillar: Beauty culture (B).

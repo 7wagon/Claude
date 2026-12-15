@@ -647,3 +647,281 @@ Primary: saves; retention above 23%; profile visits. Secondary: replies from mak
 
 **Risk notes**
 Tone must stay on the dermatologists' side; this is agreement, not rebuttal. Humectant names must match the INCI exactly or the beat is cut. Any slip toward "hydrates for hours" or "repairs your barrier" fails the 5.4 pass. Do not stitch or duet a dermatologist's video without permission; the argument is paraphrased.
+
+---
+
+### P11. Comments Dept. ep. 1: "respectfully, isn't it just overpriced water?" (S10 Comments Dept.)
+
+**Objective**
+Launch the comment-as-hook series on January 1 with the rudest real question the account has received, answered kindly and specifically. Comments per reach and reply-to-follow.
+
+**Evidence**
+In-window verified: Volume's December tracker found that turning a viewer comment into the hook worked for seven accounts at about 8x usual views (home and real estate vertical; the mechanic transfers); TikTok Next 2027 (Dec 10): 68% of users want brands engaging more deeply in comment sections. Background: NBC Select's roundup is headlined against this exact objection ("No, face mists aren't just overpriced water"); Handmade Heroes, "most face mists are just water in a nicer bottle"; Tower 28's factual reply on the "smells like chlorine" thread is the model for a calm brand answer; Glow Recipe's one-word "Touché" (pre-window) is the most-cited brand comment of the season. Caveat: there is no verified in-window face-mist post with metrics in the notes.
+
+**Insight**
+The rudest comment is the one everyone else was thinking, and answering it kindly earns more than any ad.
+
+**Platform and format**
+TikTok, 16 seconds, 9:16, voiced, faceless: the comment card over the desk set. Reels re-cut two days later.
+
+**Hook**
+The comment card itself at 0:00: "respectfully, isn't a face mist just overpriced water?"
+Alternate: "fair question from the comments: 'so it's just water?'"
+
+**Script / storyboard** (16 seconds)
+- 0:00 to 0:03. Comment card (template, Silver Shift border) over the desk: a real comment, username blurred unless the commenter agrees. If no real comment exists by Dec 31, the card is labelled "the most common question we get" and quotes the objection in its documented form; no username is ever invented. Text under the card: "fair."
+- 0:03 to 0:09. The bottle and a glass of water. VO: "most are. and the dermatologists who say plain water can leave you tighter are right: it evaporates and takes some surface moisture with it."
+- 0:09 to 0:14. Two-second mist-cloud insert, then moisturiser pressed into a hand. VO: "**[SPEC]** that's why ours has humectants in it, and why we tell you to put moisturiser on after. not magic. just not water." Fallback if the gate fails: "that's why we tell you to put moisturiser on after. it's the step before, not the last step." Text: "not magic. not water."
+- 0:14 to 0:16. Text: "next question."
+
+**Visual direction**
+Desk set, comment card top third, bottle right of frame, accent Silver Shift on the card border. Reference in words: a letters page answered by the person who actually makes the thing.
+
+**Audio**
+Real voice; no music or a barely audible bed.
+
+**Caption**
+"respectfully: most are. here's the difference. #commentsdept #facemist #skincare"
+Pinned comment: "ask the uncomfortable ones. we pin the best one every episode. the price question is answered in our 'what it costs' post."
+
+**Product presence**
+Hero, as the subject of the question. Claims check: humectants behind the spec gate; "moisturiser after" allowed; no efficacy; price is never stated in the video.
+
+**Production method**
+2.5 hours: desk set footage from Shoot C, VO, the comment card template (reusable for every episode). AI: none.
+
+**Variants**
+A (hook card): "so it's a toner in a spray bottle?" with the answer "closer. it's the step a toner would be."
+B (ending): "if you still think it's water, that's fine. drink some."
+
+**Success metric and kill/scale threshold**
+Primary: comments per 1,000 reach; reply-to-follow conversion. Scale: at 3x median, two more Comments Dept. episodes within 72 hours from the objection map (8.3, item 6). Kill: four episodes, rework the hook once, then kill.
+
+**Risk notes**
+A fabricated comment would be a fabricated testimonial in reverse and is banned; the labelled fallback is the honest version. Never mock the commenter: the first word is always "fair". Defensiveness about price reads as the "optimistical" reflex; the answer points to P09 rather than arguing value.
+
+---
+
+### P12. Anonymous: the roommate and the $68 serum (S5 Anonymous)
+
+**Objective**
+Open the confession series at zero cost in the post-Christmas lull, drive comments through an open moral question, and start the question-box submission flow.
+
+**Evidence**
+In-window, press-verified (post URLs not captured): the window's over-performing woman-led posts were storytimes with an open question and debate-heavy comments: @ryukkongeee (584.3K followers) at "more than 3 million views and 1,286 comments" (Daily Dot, Dec 10; about 5x follower count); @katieehardy13 at 1.8M views and 3,514 comments (Daily Dot, Dec 9); @samkkirkland (51.4K followers, posted Dec 10, national press Dec 14). Caveat from the retrieval pass: two other "December" storytimes (@jackiegladhill, @sarahw1012) were posted in September and April and only re-covered in December; press date is not post date. Background: Deuxmoi grows about 27K Instagram followers a month on reader tips (Instastatistics); Letterboxd's growth runs on screenshots of user reviews; TikTok Next 2027, 68% want brands in comments.
+
+**Insight**
+Every friend group has one unresolved shelf dispute, and nobody will say it first.
+
+**Platform and format**
+Reels and TikTok. 13 seconds, 9:16. Submission card over calm b-roll, three beats, open question.
+
+**Hook**
+Card 1 at 0:00: "anonymous: my roommate has been using my $68 serum as hand cream. for three months."
+Alternate: "anonymous: I found out because her hands look incredible."
+
+**Script / storyboard** (13 seconds)
+- 0:00 to 0:04. Submission card ("anonymous, via the box" header). Text: "my roommate has been using my $68 serum as hand cream. for three months." B-roll: slow pan across a bathroom shelf (own batch).
+- 0:04 to 0:08. Card 2. Text: "I found out because her hands look incredible." B-roll: kitchen table, two mugs.
+- 0:08 to 0:12. Card 3. Text: "do I say something, or start charging rent on the shelf?" B-roll: a window, rain or traffic.
+- 0:12 to 0:13. Card 4. Text: "what would you do. be honest."
+Pacing: four seconds per card, b-roll drifts, nothing cuts hard.
+
+**Visual direction**
+Base pastel cards, accent Cherry Glaze on "$68". B-roll grainy, slow, underexposed by half a stop. No bottle. Reference in words: a confession read aloud in a quiet kitchen.
+
+**Audio**
+Commercial-library ambient (room tone and a sparse piano). "December Magic", which Virlo logged at 200 new Reels in seven days on Dec 12, is unidentified in the notes and is not used until cleared.
+
+**Caption**
+"first one's ours. the next ones are yours: the box is open on our story. #anonymous #roommates #skincare"
+Pinned comment: "team 'say something' vs team 'charge rent'. go."
+
+**Product presence**
+No. Claims check: none; the "$68 serum" names no brand.
+
+**Production method**
+1.5 hours: the submission card template (reusable), three b-roll clips from the batch, assembly. AI: none.
+
+**Variants**
+A (hook): "anonymous: my best friend 'borrowed' my sunscreen for a trip and came back with a tan."
+B (ending): "update next week if she tells us what happened."
+
+**Success metric and kill/scale threshold**
+Primary: comments per 1,000 reach; question-box submissions in the following seven days. Scale: at 3x median, two more Anonymous episodes within 72 hours from real submissions. Kill: four episodes, then rework.
+
+**Risk notes**
+The first episode's scenario is written by the team, so the caption says so ("first one's ours"); presenting an invented submission as real would break the no-fabrication rule. Real submissions: strip identifying details, no names, written permission, and never run a submission about a named third party's appearance. Moral-dilemma bait can feel manufactured; specificity ("$68", "three months", "her hands look incredible") is what keeps it human.
+
+---
+
+### P13. Sleepover, the pilot (S6 Sleepover)
+
+**Objective**
+The flagship lifestyle film: three real friends, one bed, the bottle's nightstand home established, six cutdowns banked for January. Follows and saves; Stories replies.
+
+**Evidence**
+In-window verified: Pinterest Predicts 2027 (Dec 8) names "Slumber Squads", with beauty and self-care sleepover searches up 275%, core audiences Gen Z and Millennials (WWD; PPC Land), inside its "Great Offline" frame; TikTok Next 2027 (Dec 10) names "Comfort Grows Up" and tells brands to "slow down and serve audiences looking for respite"; e.l.f. ran a 733-person group GRWM at TwitchCon on Nov 14; Selena Gomez's Rare Beauty Friendsgiving TikTok (Nov 19, URL verified) at 415.8K likes and 2,467 comments is the highest-engagement verified brand-adjacent post of the window, and it is a dinner with a friend, not a product. Background: "Be Like a Woman" was still listed on Nov 12 as the soundtrack for "the shared experience of being a girl" (SocialBee).
+
+**Insight**
+The best skincare conversations happen at 1am on someone's bed, and they are never about skincare.
+
+**Platform and format**
+Reels: 75-second film, 9:16, also cut 4:5 for the feed. TikTok: the film plus six cutdowns of 10 to 20 seconds. Stories: a six-frame sequence the same night.
+
+**Hook**
+Text at 0:00: "things that happen at a skincare sleepover, part 1."
+Alternate: "every friend group has all three."
+
+**Script / storyboard** (75 seconds; subtitles on all speech; the conversation is real, prompted not scripted, and released)
+- 0:00 to 0:04. Wide, bedroom, three women in pyjamas on a bed, two practical lamps. Text: "things that happen at a skincare sleepover, part 1."
+- 0:04 to 0:14. Three type cards, three seconds each, each over its subject: "the 9-step girl" (a tray of nine products, she is counting them); "the zero-step girl" (face in a pillow); "the girl who brought the mist" (the bottle on the nightstand; she picks it up).
+- 0:14 to 0:24. The pass-around. Mist girl sprays zero-step girl, who flinches, then shrugs. Text: "try this before the mask." 9-step girl, subtitled: "that's step two for me." No further product talk in the film.
+- 0:24 to 0:40. Masks go on. The debrief, subtitled from real audio, with text beats over the best lines: "ok but who's texting him" / "I said I was fine" / "she's not fine" / laughter.
+- 0:40 to 0:55. Montage: claw clips, a phone passed around, a snack tray, someone asleep in a mask. Text beats: "the 9-step girl, step 7" / "the zero-step girl, asleep" / "the girl who brought the mist, reading the group chat aloud".
+- 0:55 to 1:10. One lamp left on. Three faces shining. Someone, subtitled: "we should do this every week." Text repeats the line.
+- 1:10 to 1:15. End card: "sleepover, part 1. part 2 when they let us back in."
+Cutdowns: the pass-around; "who's texting him"; asleep in the mask; the nine-product count; the trio intro; "every week".
+
+**Visual direction**
+Warm practical light only, pastel bedding as the base, one accent (a Moss Boss throw), no ring light, no "content" posture, nobody looks at the lens. The bottle sits on the nightstand in every wide. Cinema camera, 24 fps, handheld but calm. Reference in words: the last twenty minutes of a girls' night, filmed by the friend who is good at it.
+
+**Audio**
+Location sound and subtitles; a warm commercial-library track under the montage. "Be Like a Woman" is major-label and used only if it is in the commercial library.
+
+**Caption**
+"every friend group has all three. #sleepover #girlhood #skincare"
+Pinned comment: "which one are you. we're the one who brought the mist, obviously."
+
+**Product presence**
+Nightstand prop in every wide and one pass-around line, "try this before the mask". Claims check: no spoken or written claim; "before the mask" is a usage moment.
+
+**Production method**
+16 hours: three hours casting and prep (three paid friends of the brand, releases covering the recorded conversation), five hours evening shoot (Shoot D), eight hours edit including six cutdowns and the Stories frames. AI: colour studies only, never a face or a voice. This is the one brief that should not be faked from a laptop.
+
+**Variants**
+A (hook): "we put three skincare types in one bed and filmed what happened."
+B (ending): "part 2: the morning after. nobody could tell which one was the 9-step girl." (a joke about routines, not an outcome claim; keep it that way)
+
+**Success metric and kill/scale threshold**
+Primary: saves and follows per 1,000 reach; Stories replies. The cutdowns are measured as their own posts. Series rule: four monthly episodes before judgement; if the film underperforms but two cutdowns beat median saves, the series continues as cutdowns-first.
+
+**Risk notes**
+Cost and holiday scheduling (slip rule in 2.2). Consent: the women must agree to the debrief audio being used, line by line. Never mock the zero-step girl's skin, or anyone's. One more product line turns it into an ad. Faces shining under one lamp is the aesthetic, not a skin claim; no "glow" language in copy.
+
+---
+
+### P14. Small Print: "kinda chic to go to bed with clean skin" (S11 Small Print)
+
+**Objective**
+The cheapest post on the account, on Day 1, to fill the cadence and prove the voice can land in six seconds. Shares at a cost of under 20 minutes per post after the first.
+
+**Evidence**
+Background with an in-window anchor: "kinda chic to..." reframes an everyday habit as stylish (Dictionary.com; Psychology Today, Aug 2026); Iowa State Daily's year-end list, "2026 is kinda chic", says the phrase "took over style discourse", which keeps it current to Dec 31. The window's humour engine was 5-to-10-second, text-led, single-gag templates ("Dear Santa, I'm a size..." recommended at 5 to 10 seconds by Maxifollowers and New Engen; "my coffee sounded weird this morning" with a discover page listing 2.3M posts). The Pleated Jeans Dec 13 roundup confirms the deadpan register.
+
+**Insight**
+Reframing a boring habit as a style choice is how she gives herself permission to do it.
+
+**Platform and format**
+Reels and TikTok, six seconds, 9:16, text over one b-roll shot.
+
+**Hook**
+Text at 0:00: "kinda chic to go to bed with clean skin."
+Alternate: "kinda chic to own one mist instead of six toners."
+
+**Script / storyboard** (6 seconds)
+- 0:00 to 0:05. One shot from the b-roll batch: a pillow and a bedside lamp, locked off. Text in brand sans, lowercase, centred, present from frame one: "kinda chic to go to bed with clean skin."
+- 0:05 to 0:06. The lamp clicks off. Black. Out.
+
+**Visual direction**
+Pastel bedding (base), Moon Lilac text (accent), nothing else. Reference in words: a fortune-cookie line printed on a hotel pillowcase.
+
+**Audio**
+Original: the lamp click. Optionally the lo-fi library bed from P01 for consistency.
+
+**Caption**
+"kinda chic. #kindachic #nightroutine #skincare"
+Pinned comment: "finish the sentence: kinda chic to ______."
+
+**Product presence**
+No. The product appears only as the punchline in sibling caption A ("one mist instead of six toners"), which is a count, not a claim. Sibling B doubles as the guardrail-compliant usage line: "kinda chic to put moisturiser on after the mist."
+
+**Production method**
+30 minutes after the b-roll batch exists. Batch ten Small Print posts a week from the same ten clips. AI: none.
+
+**Variants**
+A: "kinda chic to own one mist instead of six toners."
+B: "kinda chic to put moisturiser on after the mist."
+
+**Success metric and kill/scale threshold**
+Primary: shares; cost per post under 20 minutes. Judged as a series of four. Retire the "kinda chic" line in January unless the comments keep completing it; the template slot then takes whatever text gag the trackers list that week (join within 72 hours of first mention, never on a negative week-on-week).
+
+**Risk notes**
+The meme is from spring to August 2026 and could read late; the year-end citation covers December only. Never "kinda chic to have clear skin" or any line that grades skin. Keep it to habits.
+
+---
+
+### P15. BFRE Picks: five films where the getting-ready scene is the best scene (S8 BFRE Picks)
+
+**Objective**
+The Christmas Day post: curation as authority, nothing to sell, the account being good company on a film day. Saves and follows from women who love film as much as beauty.
+
+**Evidence**
+Background: Letterboxd's social manager said "a big part of my job is posting stills and quotes from films which gets a lot of engagement for us" (Link in Bio, about spring 2024); Mubi's curation is "both an aesthetic choice and a strategic branding tool" (Erasmus thesis). In-window: The New York Times agreed to acquire Letterboxd for $330M (announced Dec 7/8; NPR); Pinterest Predicts 2027 (Dec 8) "Hard Copy", physical media aesthetic +65%; the cohort's nostalgia band is 2002 to 2014 (Avril, Twilight's 18th anniversary Nov 21, Hunger Games, Charli XCX); Elle Fanning's makeup-compact Givenchy gown at the Sunrise on the Reaping premiere is a live beauty-film crossover. Caveat: the five films below are my picks inside the band, not findings, and depend on which stills can be licensed.
+
+**Insight**
+The getting-ready scene is the only part of a film where she is the one being watched on her own terms.
+
+**Platform and format**
+Instagram carousel: title plus five stills, 4:5, zine layout. Reels and TikTok: a 15-second slideshow, 9:16. Licensed stills only.
+
+**Hook**
+Card 1: "the getting-ready scene is the best scene in these five films and we'll die on this hill."
+Alternate: "five films, five mirrors, one question: which one are you tonight."
+
+**Script / storyboard** (15 seconds; proposed films, subject to licensing: Mean Girls, 2004; Marie Antoinette, 2006; Twilight, 2008; Black Swan, 2010; The Hunger Games, 2012)
+- 0:00 to 0:02. Title card, text as the hook.
+- 0:02 to 0:04.5. Still 1 (Mean Girls). Band text: "getting ready to be perceived by three people whose opinions she's pretending not to care about."
+- 0:04.5 to 0:07. Still 2 (Marie Antoinette). "getting ready to be the most looked-at woman in the room, which is the job."
+- 0:07 to 0:09.5. Still 3 (Twilight). "getting ready for a prom she said she didn't want to go to."
+- 0:09.5 to 0:12. Still 4 (Black Swan). "getting ready to become someone else and not come back."
+- 0:12 to 0:14. Still 5 (The Hunger Games). "getting ready to be watched by everyone, and smiling."
+- 0:14 to 0:15. End card: "which one are you tonight."
+Pacing: 2.5 seconds per still, a slow 3% push on each, hard cuts.
+
+**Visual direction**
+Licensed still full-bleed, the still-and-line band in Silver Shift at the bottom, the line in lowercase brand sans. Carousel pages use the zine layout (Hard Copy). No product anywhere. Reference in words: a page torn from a film magazine's "mirror scenes" feature.
+
+**Audio**
+Commercial-library cinematic cue, warm strings. No film audio.
+
+**Caption**
+"the getting-ready scene is the best scene. fight us. which one are you tonight. #bfrepicks #letterboxd #film"
+Pinned comment: "picks is weekly. tell us the getting-ready scene we missed."
+
+**Product presence**
+No. Claims check: none.
+
+**Production method**
+3 hours plus licensing lead time: licence each still through an agency with a commercial social licence, log it, build the band and the zine pages. If a still cannot be licensed in time, Plan B is quote-only cards (the line and the film title, no image), which is the "quotes" half of the Letterboxd format; Plan C is own-shot recreations of a mirror scene with props and no faces. AI: none.
+
+**Variants**
+A (hook): "five mirrors, five films, one question."
+B (ending): "the sixth one is you, in your bathroom, in twenty minutes."
+
+**Success metric and kill/scale threshold**
+Primary: saves and shares; follows from Picks posts specifically (aspirational editorial; above account median saves). Four weekly episodes before judgement.
+
+**Risk notes**
+Rights are the whole risk: studio stills are copyrighted and a brand account cannot assume the editorial posture a fan account takes; licence or use Plan B. Including The Hunger Games while a studio campaign is live could read as riding it; the line is about her, not the film. Never comment on an actress's face or body; the lines are about what she is getting ready for. Keep Picks in her lane (getting ready, girlhood, the Before) so the account never turns into film-bro commentary.
+
+---
+
+## 4. What to validate with these fifteen (carried from Part 5, 8.3)
+
+1. Does the entertainment-heavy launch mix (P01, P02, P04, P05, P12, P14) produce follows per reach above the provisional median, and does P09 out-save everything else?
+2. Which two of the fifteen produce the most sends? Those series become the daily spine in Part 6's second half.
+3. Does P03 hold retention above 23% through the loading bar? If not, the next 0% episodes run at 15 seconds.
+4. Do the holiday-format posts (P02, P06) fall off after Dec 26 as the audio data suggests? P07 to P11 are built to be unaffected.
+5. Log every "is it just water", "it'll dry me out" and "is it a setting spray" comment from Day 1; the counts decide which Behind the Bottle episode follows P10 and which Comments Dept. episode follows P11.
+6. Compare link taps from the P06 companion Story against the P07 feed post (the Glossy finding). If Stories win, feed product share stays at the floor.
