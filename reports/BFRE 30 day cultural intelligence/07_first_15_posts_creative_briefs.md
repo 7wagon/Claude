@@ -1,0 +1,376 @@
+# Part 7: Execution: the first 15 posts, ranked, with creative briefs
+
+**Prepared:** December 15, 2026. **Inputs:** Part 5 (series S1 to S12, Priority 15 scoring, claims guardrails in 5.4, voice and visual system) and the research notes (product opportunity, girlhood and nostalgia, beauty and GRWM, the two URL retrieval passes, the beauty brand database, the Picturestart deconstruction). **How to read this:** every brief cites the finding it is built on and says whether that finding is in-window verified (dated Nov 15 to Dec 15, 2026, with a URL or a named tracker) or background (older, or tracker-only). Every number is reproduced exactly as the notes recorded it; where the notes had no number, the brief says so. Everything under "Insight", "Script", "Variants" and the creative lines is a hypothesis to be tested, not a finding.
+
+**Standing caveats carried from the notes:** no post-level data for @picturestart could be observed; Reddit was inaccessible; almost no in-window post has visible views, likes or shares (exceptions are quoted); the Selfnamed specification sheet was not available to the researchers, so every product line below carries a spec gate.
+
+**Calendar note:** Day 1 is Friday December 18, 2026; Day 15 is Friday January 1, 2027. The dates below are my recommended slots inside that range (P01 and P02 by Dec 22, P03 by Dec 23, P06 by Dec 24, as required). The Part 6 calendar holds the final slot for each ID.
+
+---
+
+## 1. Ranking
+
+Scores are the Part 5 scores (1 to 5) for (a) organic reach, (b) audience relevance, (c) production efficiency, (d) commercial value. One score is adjusted here, with the reason given under the table. Ties are broken by reach, then by perishability. Hours are production hours for one creative director with a laptop, excluding the one-time template builds in Section 2 (those are listed separately).
+
+| Rank | ID | Title | Series | Reach | Relevance | Efficiency | Commercial | Total | Recommended post date | Hours | Product presence |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | P01 | Skin Wrapped 2026 | S1 The Receipt | 5 | 5 | 5 | 3 | 18 | Sun Dec 20 (Day 3) | 4 | Soft: one text line on card 5 |
+| 2 | P03 | 0%: the holiday party he was not supposed to be at | S2 0% (Before) | 4 | 5 | 4 | 4 | 17 | Tue Dec 22 (Day 5) | 6 | Background prop at 0%, one 2-second spray |
+| 3 | P02 | Keep Smiling, family dinner edition | S4 Keep Smiling | 4 (was 5) | 5 | 5 | 2 | 16 | Fri Dec 18 (Day 1) | 1.5 | No (the word "misted" in text only) |
+| 4 | P04 | We Noticed: every December PR box, translated | S9 We Noticed | 4 | 4 | 5 | 3 | 16 | Sat Dec 19 (Day 2) | 2 | Self-referential: a render on the final card |
+| 5 | P05 | Then / Now: the 2014 bathroom selfie | S3 Then / Now | 4 | 5 | 5 | 2 | 16 | Mon Dec 21 (Day 4) | 3 | No |
+| 6 | P06 | The Basket for the friend who says she's "fine" | S12 The Basket | 4 | 5 | 3 | 4 | 16 | Wed Dec 23 (Day 6) | 4 | One item among six, no price |
+| 7 | P07 | It's not your foundation, it's the ten seconds before it | S2 / S7 | 3 | 4 | 4 | 5 | 16 | Mon Dec 28 (Day 11) | 5 | Hero |
+| 8 | P08 | Is it a mist or a setting spray? | S10 / S7 | 3 | 4 | 4 | 5 | 16 | Wed Dec 30 (Day 13) | 3 | Hero |
+| 9 | P09 | Behind the Bottle: what a 100 mL mist costs | S7 Behind the Bottle | 3 | 4 | 4 | 5 | 16 | Sun Dec 27 (Day 10) | 5 | Hero (the subject) |
+| 10 | P10 | The evaporation argument, conceded and answered | S7 Behind the Bottle | 3 | 4 | 4 | 5 | 16 | Tue Dec 29 (Day 12) | 3 | Hero |
+| 11 | P11 | Comments Dept. ep. 1: "isn't it just overpriced water?" | S10 Comments Dept. | 3 | 4 | 5 | 4 | 16 | Fri Jan 1 (Day 15) | 2.5 | Hero |
+| 12 | P12 | Anonymous: the roommate and the $68 serum | S5 Anonymous | 4 | 4 | 5 | 2 | 15 | Sat Dec 26 (Day 9) | 1.5 | No |
+| 13 | P13 | Sleepover, the pilot | S6 Sleepover | 4 | 5 | 2 | 4 | 15 | Thu Dec 31 (Day 14) | 16 | Nightstand prop plus one pass-around line |
+| 14 | P14 | Small Print: "kinda chic to go to bed with clean skin" | S11 Small Print | 3 | 4 | 5 | 3 | 15 | Fri Dec 18 (Day 1, second post) | 0.5 | No (product is the punchline in one sibling caption) |
+| 15 | P15 | BFRE Picks: five films where the getting-ready scene is the best scene | S8 BFRE Picks | 3 | 4 | 4 | 1 | 12 | Fri Dec 25 (Day 8) | 3 | No |
+
+**The one adjustment.** P02's reach score drops from 5 to 4. Part 5 scored it on the Virlo Dec 14 reading (317 creators in 7 days, +6240% week on week, still accelerating). The strategy's own timing rule (4.3) says dialogue-line formats run three to five weeks and a brand should join within seven days of first tracker mention with a strong, specific version. Virlo's first dated page for the line is Dec 10; Day 1 is Dec 18, eight days later and 31 days after the Nov 17 origin tweet. That is late-cycle for a lip-sync format, so P02 moves to the earliest possible slot (Day 1, not Dec 22) and carries a morning-of tracker gate (Brief P02, Success metric). The total falls to 16; P03 moves up to second because it is less perishable and its retention signal matters more for the series it launches.
+
+**Why this order and not strict score order.** P02, P04 and P14 lead on Days 1 and 2 because they cost under two hours each and set the voice before anything that costs money. P01 lands on a Sunday inside recap season (Wrapped launched Dec 2; the "and with that, the 2026 season has come to a close" sound and 12-frame recap templates run to Dec 31 per Epidemic Sound and the TikTok discover pages). P03 and P06 sit in holiday-party and last-minute-gifting week. P15 is the Christmas Day post: film stills, nothing to sell, the account being good company. P12 opens the post-Christmas lull when people are home and arguing. P09, P07, P10, P08 form the trust-and-conversion block of Dec 27 to 30, once there is someone to convert and when New Year's Eve prep is the live occasion. P13 closes the year as a "New Year's Eve in" sleepover. P11 opens January, by which point there should be a real comment to answer.
+
+---
+
+## 2. Production plan
+
+### 2.1 Build once, before Day 1 (Dec 15 to 17, about 10 hours)
+
+These are the brand's recurring "characters" in the TikTok Next 2027 sense (recurring characters, lore, appointment drops). Build each as a template with locked type styles and colour tokens so a post is a copy change, not a design job.
+
+1. **Pastel type system.** One brand sans (licensed for commercial use, with a web and desktop licence). Three text styles for 9:16 and 4:5: headline lowercase at roughly 7% of frame height, body at 4%, small print at 2.5%. Base pastels from the brand palette. One accent token per post, never two, drawn from the 2027 palettes in the notes: Soft Butter, Moon Lilac, Cherry Glaze, Silver Shift, Dreamy Cerulean (Mintoiro for Omi), Moss Boss green or a Cyber Grime chrome (Pinterest Predicts 2027, Dec 8). The accent is a typographic colour, a sticker, a ribbon or a single prop. It is never a full re-skin.
+2. **The "0%" card.** A lower-third loading bar in brand type with a percentage counter that jumps on cuts (not linear). A fixed bottom-left "seat" marker for the bottle so every 0% frame places it in the same corner. Export as an overlay with alpha for CapCut or Premiere.
+3. **The Receipt / Wrapped card template.** Six 1080 x 1350 cards and a 9:16 flip version: big numeral or big line, small caption, a one-line footer. Card 6 is always a fill-in-the-blank the viewer screenshots. Nothing in it borrows Spotify's gradients, typeface or green.
+4. **The Then / Now split.** Two full-bleed frames, a one-frame pastel flash on the cut, a top caption band. Hard cut, no transition.
+5. **The comment card and the submission card.** A screenshot-style comment in brand type (Comments Dept.) and an "anonymous, submitted via the box" card (Anonymous). Both read as a series on sight.
+6. **The still-and-line band.** A lower band for licensed film stills with one line of brand type (Picks). A six-page zine layout for carousels (Pinterest Hard Copy, physical media aesthetic +65%).
+7. **The product render pack.** AI image generation is allowed here and only here: the bottle on seamless in each base pastel, overhead, three-quarter, and a macro of the nozzle, plus abstract textures (paper grain, soft gradients). Also shoot, once, real footage of the actual mist cloud: backlit, black and pastel backgrounds, 120 fps, three sprays each. The real cloud is used in P03, P07, P08, P10 and P11 because nozzle quality is a documented complaint ("sprays the product in an uneven spurt" versus "a fine, even coat", Skinsort and NBC Select in the product notes) and the footage is the honest proof of what the sprayer does. Spec gate: confirm with the actual Selfnamed pump before calling it "fine" on screen.
+8. **B-roll batch.** Ten six-second clips in one hour: pillow and lamp, bathroom shelf pan, kitchen table with two mugs, bus or car window, tissue paper overhead, a towel, a sink edge, a phone face-down, a claw clip, a door handle. These feed P12, P14 and any Small Print.
+
+### 2.2 Shoot days (four, two of them half days)
+
+- **Shoot A, bathroom batch (Dec 17 or 18, half day, one real bathroom, one or two paid friends of the brand with written releases).** Covers P03 (the shared beats once: spray, moisturiser, tint, phone face-down, coat and door; then eight to ten situation-specific inserts for future 0% episodes), P02 (ten "composed faces" held for four seconds each, with and without a mouthed line), and P07 (the half-face prep demo on one willing participant with a visibly dry patch, macro lens, locked tripod, same light both sides).
+- **Shoot B, basket overhead (Dec 22, one hour).** P06 and one spare basket for "the kit" later.
+- **Shoot C, desk set (Dec 23 or Dec 26, half day).** One overhead desk, pastel surface, the bottle, the printed spec sheet with confidential rows masked, a glass of water, a paper towel, a plain unbranded bottle with a paper label, line-item props (empty bottle, pump, vial, flat box, shipping label). Record all voiceovers the same day. Covers P08, P09, P10, P11 and the water-drying time-lapse.
+- **Shoot D, Sleepover (Dec 27 or 28, evening, cinema camera, three paid friends of the brand, releases covering the recorded conversation).** P13 film plus six cutdowns. If the cast is not in town over the holidays, slip to Jan 3 and the Part 6 calendar fills Dec 31 with a 0% episode from the Shoot A batch.
+
+### 2.3 Batching the briefs
+
+| Batch | Briefs | Shared assets | Laptop days |
+|---|---|---|---|
+| Type-only | P01, P04, P05, P12, P14 | Type system, Receipt template, Then/Now split, submission card, b-roll batch | Dec 16 to 19 |
+| Bathroom | P02, P03, P07 | Shoot A, 0% card, real mist cloud | Dec 18 to 21, P07 edit Dec 26 |
+| Desk, voiced | P08, P09, P10, P11 | Shoot C, comment card, line-item props, render pack | Dec 26 to 29 |
+| Licensed stills | P15 | Still-and-line band, rights log | Dec 20 to 23 (licensing lead time) |
+| Film | P13 | Shoot D | Dec 28 to 30 |
+
+Total: about 60 production hours across the 15 briefs plus about 10 hours of template build, over 17 days. That is a full-time load for one person for two and a half weeks; if it has to be cut, P13 is the only brief that can slip without breaking a date dependency.
+
+### 2.4 Licensing checklist (per post, logged)
+
+- **Music:** commercial library only (Epidemic Sound, Artlist, or the platform's own commercial music library for business accounts). Major-label tracks named by the trackers ("Time", "Boom Clap", "I'm With You", "Be Like a Woman", "Last Christmas", "Housewife") are not assumed available to a business account; where a brief references one, it says so and gives the library-mood fallback. The notes could not identify "original sound - cluberich", "Paper Moon Static", "Snow Notes" or "December Magic" beyond tracker names; do not use any of them until identified and cleared.
+- **Dialogue lines (the Panem line):** use the platform-licensed sound only if the business account can access it; otherwise do what Peacock did on Dec 9 (adopt the register in text and caption without the audio). Never rip film audio.
+- **Film stills:** licensed through an agency with a commercial social licence, or public domain. A rights log entry per still (source, licence number, term, territories). No screenshots from streaming.
+- **Photos of real people:** written release before posting, covering social use and edits; for Then / Now submissions, both photos. Never AI-aged, never AI-generated.
+- **Stock footage:** licence checked for commercial social use; keep the invoice in the log.
+- **Fonts:** commercial licence covering video and social.
+- **No scraped UGC.** Audience reposts only with a written yes, and the yes is kept.
+- **Quotes:** paraphrase documented discourse ("dermatologists have said for years"), do not put a named professional's quote on screen in a product video without permission.
+
+### 2.5 Approval checklist (every post, before scheduling)
+
+1. **Claims pass (Part 5, 5.4).** Nothing says or implies: restores, rebalances or feeds the microbiome; probiotic; prevents breakouts, acne-safe, non-comedogenic; sets or holds makeup for any number of hours; medical-grade, clinical-grade, dermatologist-recommended; hypoallergenic or "for sensitive skin"; kills bacteria. Allowed only if the Selfnamed spec sheet confirms: "formulated with humectants", "fragrance-free", "alcohol-free", "formulated with [named prebiotic ingredient]", sensory words that are true ("fine mist"). Anything the spec sheet does not state is not said. Every brief below marks its spec-gated lines **[SPEC]** with the fallback wording if the gate fails.
+2. **No synthetic people.** No AI faces, no AI hands presented as real, no fabricated testimonials, no fabricated comments or submissions. AI is for renders, type, textures and set extension only. Half of Gen Z report muting accounts that feel like AI slop (Vista Social, vendor data); TikTok Next 2027 warns against it; e.l.f. advertised against it this season.
+3. **No competitor shown without purpose.** No competitor packaging, logo or name in any video. Category props are unbranded. Brand-to-brand banter is comments-only and kind.
+4. **The joke is never on a woman's face, body or skin.** It is on the industry, the ritual or the situation.
+5. **No "girls' version of X" framing, no coined "-core".**
+6. **Brand small in the joke.** Any post that mocks a pattern includes BFRE in it.
+7. **Reply plan ready.** Who is answering comments in the first two hours, and the three reply templates (factual, bit extension, honest "we have not tested that").
+8. **Rights log entry complete** (music, stills, releases, fonts).
+9. **Spec sheet open on the desk** for every product-adjacent line, caption and pinned comment.
+
+### 2.6 Measurement bootstrap
+
+Part 5's kill and scale rules use the account median, which does not exist on Day 1. Rule for the first two weeks: the nine posts of Days 1 to 3 set a provisional median per content type; from Day 4 the median is a rolling seven-day figure; Dash Social floors apply throughout (Instagram beauty engagement about 2.9%, retention about 23%). The 3x and 5x triggers in 6.3 are measured against the provisional median from Day 4. The Monday review (6.2) runs on Dec 21 and Dec 28 as scheduled.
+
+---
+
+## 3. The fifteen briefs
+
+Briefs are in rank order. Timecodes are minutes:seconds. "VO" is a real human voice recorded by the team or a paid friend of the brand; no synthetic voice. "Text:" lines are the on-screen copy, written out exactly.
+
+---
+
+### P01. Skin Wrapped 2026 (S1 The Receipt)
+
+**Objective**
+Open the account's share engine on a Sunday inside recap season. Establish the Receipt card stack as a recurring character, seed the "skin twin" share mechanic, and set the provisional benchmark for shares per reach.
+
+**Evidence**
+In-window verified: Spotify Wrapped 2026 launched about Dec 2 with the new Audio Twin feature; the meme wave ran on mismatched twins ("a 37-year-old in Moldova"), "listening age" shocks and parody "Life Wrapped" slides (Her Campus; Thunder Dungeon, Dec 2; HuffPost; Memebase, Dec 6). The CTA "Share this so your twin sees it" is on @dearaudiotwin's Dec 2 TikTok (URL verified in the lifestyle retrieval pass). The finder app claimed "more than 95,000 submissions" (@dailymail TikTok, Dec 3). An NBA account (@atlhawks, Dec 2, URL verified) adopted the format, proving brand-safe adoption. #spotifywrapped was listed at 789.1M views (Pepper Agency citing TikTok Creative Center). Recap templates "make saying goodbye to the year feel like an accomplishment" (Epidemic Sound). Background: Letterboxd's screenshot-of-a-review ecology shows "data about me" formats persist year-round. Caveat: by Dec 20 the format is 18 days old; no tracker gave a week-on-week figure for Wrapped parodies, so this is a deliberate late entry justified by recap season running to Dec 31 and by the post being about skin, not about Spotify.
+
+**Insight**
+She likes being quantified as long as she gets to write the joke first.
+
+**Platform and format**
+Both. Instagram: six-slide carousel, 1080 x 1350 (saves and sends). TikTok and Reels: a 14-second card flip, 9:16, screen-record pacing. Format type: type-led card stack.
+
+**Hook**
+Card 1: "your skin wrapped is in."
+Alternate: "spotify gave you an audio twin. we're giving you a skin twin."
+
+**Script / storyboard** (video version, 14 seconds; the carousel is the same six cards)
+- 0:00 to 0:02. Card 1, Soft Butter base. Small caps top: "SKIN WRAPPED 2026". Headline: "your skin wrapped is in." Small print, bottom: "numbers made up. feelings real." Soft UI click on the cut. Render: flat type card, AI paper grain only.
+- 0:02 to 0:04. Card 2. Big numeral in Moon Lilac: "1,460". Caption: "minutes spent in the mirror deciding whether that's a pimple or a mosquito bite." Click.
+- 0:04 to 0:06. Card 3. Headline: "your top genre:" Big line: "dewy but not oily, somehow." Click.
+- 0:06 to 0:08. Card 4. Headline: "your listening age:" Big line: "your skin says 24." Second line, smaller: "your 9pm bedtime says 61." Click.
+- 0:08 to 0:10. Card 5. Headline: "your skin twin:" Big line: "lives in portland. also forgot sunscreen in february." Footer, small print: "1 bottle. 100 mL. zero rationing." Click.
+- 0:10 to 0:14. Card 6, held four seconds for the screenshot. Headline: "screenshot. fill in yours." Blank fields in brand type: "top genre: ______ / listening age: ______ / skin twin: ______". Footer: "tag your skin twin so she sees it."
+Pacing: two seconds per card, the last card doubled. No motion beyond the cut and a 4% scale settle on each card.
+
+**Visual direction**
+Base: Soft Butter card, generous margins, lowercase brand sans. Accent: Moon Lilac on the numerals only. Hierarchy borrows the big-number-small-caption logic of year-end recaps without any Spotify trade dress (no gradients, no green, no rounded display face, never the word Wrapped set as a logo). Texture: AI paper grain at 8% opacity. No bottle image; the product is one line of text. Reference in words: a receipt printed on good paper, not an app screen.
+
+**Audio**
+Original: a soft UI click per card over a low commercial-library lo-fi pluck bed. No Spotify sounds, no trending track. The Wrapped parodies in the notes were image and text led; none had a verified sound.
+
+**Caption**
+"your skin wrapped is in. numbers made up, feelings real. tag your skin twin so she sees it. #skinwrapped #wrapped2026 #skincare"
+Pinned comment: "ours: top genre 'put moisturiser on after the mist, eventually.' listening age 61. drop yours."
+
+**Product presence**
+Soft. One footer line on card 5: "1 bottle. 100 mL. zero rationing." Claims check: 100 mL is a fact; "zero rationing" is an attitude, not a duration or an outcome. The pinned comment's "moisturiser after the mist" matches the usage instruction in 5.2 and claims nothing.
+
+**Production method**
+Figma or Keynote for the six cards (export PNG for the carousel), CapCut or After Effects for the flip. AI: paper grain texture only. 4 hours, of which 2 build the reusable Receipt template. Reusable: the template, the fill-in card as a monthly fixture ("your january skin receipt").
+
+**Variants**
+A (hook): card 1 reads "spotify gave you an audio twin. we're giving you a skin twin."
+B (ending): card 6 footer reads "send this to the friend whose skin twin you are." (shifts the mechanic from tag to send).
+
+**Success metric and kill/scale threshold**
+Primary: shares per 1,000 reach (entertainment). Secondary: comments tagging a friend; views-to-followers ratio. This post helps set the provisional median, so its own kill test is relative: if it is in the bottom three of the nine Day 1 to 3 posts on shares, the January Receipt gets a new hook before episode two. Scale: at 3x the provisional median views, two follow-ups within 72 hours ("your friend group's skin wrapped" and a comment-card reply to the best twin story). The Receipt gets four episodes before judgement.
+
+**Risk notes**
+Late to Wrapped (18 days) and "brand does Wrapped" is a known cringe pattern; the defence is owning the design, making the numbers explicitly fake on card 1 and keeping the joke on skin, not on Spotify. Trade dress is a real risk: no Spotify colours, type or layout. No claim risk. Cake-pop lesson: do not seed this to creators; let the fill-in card travel on its own.
+
+---
+
+### P02. Keep Smiling, family dinner edition (S4 Keep Smiling)
+
+**Objective**
+Ride the window's fastest-rising dialogue format in its last viable week, establish the account's deadpan register on Day 1, and earn the first sends ("this is me at Christmas dinner").
+
+**Evidence**
+In-window verified: the line originates in The Hunger Games' Nov 17 X post (URL verified). Virlo's Dec 10 trend page logged "roughly 217 videos and about 54.3M total views", top examples at about 3.8M, 2.6M and 2M; Virlo's Dec 14 reading was 317 creators in seven days, +6240% week on week, with an example "reached 8.1M views" (aggregator figures; creator URLs not indexed). On4t's reading of the meaning: "I will go along with this, I will keep smiling, and I will do it again tomorrow." Peacock adopted the register as a brand on Dec 9 ("Tell us what you really think", URL verified) without the audio. The Gossip Girl Thanksgiving dinner format carried into Christmas Eve versions (On4t). The Pleated Jeans Dec 13 roundup confirms the register of women's humour this month (deadpan, being perceived). Caveat: no demographic split exists for the format; the female skew is inferred from the fandom (74B+ views on Hunger Games fan content) and the researcher's reading. Timing caveat is in Section 1.
+
+**Insight**
+Going home means performing a version of yourself your family can digest, and everyone at the table knows it.
+
+**Platform and format**
+TikTok on Day 1; Reels re-cut on Day 3. Six to seven seconds, 9:16. Text over a composed face (real woman) or a text-only card sequence; lip-sync only if the platform-licensed sound is available to the business account.
+
+**Hook**
+Text at 0:00: "mom: 'you look tired.'"
+Alternate: "aunt: 'so, are you seeing anyone?'"
+
+**Script / storyboard** (7 seconds)
+- 0:00 to 0:02. Card on the brand pastel, Cherry Glaze accent on the quote marks. Text: "mom: 'you look tired.'" Silence.
+- 0:02 to 0:04. Card 2. Text: "me, who did a full routine, misted, and slept nine hours:"
+- 0:04 to 0:07. Shot: a real woman (paid friend of the brand, from Shoot A), kitchen practical light, composed face, slow 5% push-in. Version 1 (sound available): she mouths the line. Version 2 (no sound): the line appears word by word in brand sans: "panem today. panem tomorrow. panem forever." Freeze on the last word. Hard out.
+Faceless option: a slow push on hands folding a napkin at a set table, same text.
+Pacing: two beats of set-up, one beat of payoff, no music swell.
+
+**Visual direction**
+Base pastel cards with the single Cherry Glaze accent (quote marks, or her one red nail in the shot). Warm tungsten kitchen, no ring light, no filter. The bottle is not in frame; the joke stays clean. Reference in words: a holiday-card portrait where the subject has decided not to blink.
+
+**Audio**
+Preferred: the "Panem today, Panem tomorrow, Panem forever" dialogue sound, only if the business account can access it in the commercial library (dialogue clips often are not). Fallback (recommended as default): no music, room tone and one cutlery clink from the library; the line in text, the Peacock approach. Never film audio ripped from the film.
+
+**Caption**
+"it's the lighting in this house, diane. #panemtodaypanemtomorrowpanemforever #homefortheholidays #skincare"
+Pinned comment: "tell us what she said to you. we're collecting them for the sequel."
+
+**Product presence**
+No. The word "misted" appears in the set-up text. Claims check: none; "slept nine hours" is a joke, not an outcome.
+
+**Production method**
+1.5 hours on a laptop once Shoot A has delivered ten composed faces (four seconds each, with and without a mouthed line). If Shoot A is not done by Dec 18, use the faceless napkin option from the b-roll batch. AI: none.
+
+**Variants**
+A (hook): "aunt: 'so, are you seeing anyone?' / me, who deleted the apps in october:" then the line.
+B (ending, evergreen, no trend dependency): card 3 is text only: "me: [smiles] 'it's the lighting.'" This is the version to post if the tracker gate fails.
+
+**Success metric and kill/scale threshold**
+Primary: shares per 1,000 reach. Gate: on the morning of Dec 18 check Virlo's creators-in-last-7-days and week-on-week figure for the format; if week on week is negative, post Variant B. Scale: if it beats the provisional median on shares, cut the "sequel" from the comments within 72 hours (also feeds Comments Dept.). Kill: per 6.3, a trend adoption is repeated only if the first attempt beat median shares; otherwise one and done.
+
+**Risk notes**
+Late-cycle entry reads as a brand arriving after the party; the Day 1 slot and the gate limit that. A brand lip-syncing badly is the cringe case: use the real woman only if she can hold a deadpan, otherwise text. Never mock the mother; the joke is the lighting and the ritual. No Hunger Games footage, logos or stills; the line is a widely used quote carried in text or the platform's own sound. "Optimistical" lesson: if the comments turn on the brand, answer in the open within 24 hours, no screenshots of definitions.
+
+---
+
+### P03. 0%: getting ready for the holiday party he was not supposed to be at (S2 0% (Before))
+
+**Objective**
+Launch the signature series. Teach the viewer where the bottle lives in frame (bottom-left at 0%) without explaining it. Hold retention through a loading bar and set the series' watch-through baseline.
+
+**Evidence**
+Tracker-verified, window-adjacent: Later logged "GRWM, now buffering" (0% to 100%, pajamas and eye patches to full look) in its Oct 30 roundup and its November header; New Engen's November roundup names "Makeup Loading Bar" as a format; neither surfaced a post URL. Hyper-specific situational GRWM ("GRWM to cry in the bathroom at work", "for my villain arc") is the dominant GRWM register (ContentGrip, late Oct 2026). Virlo's Dec 7 hook study: 33.5% of TikToks with a cliffhanger hook reached Virality Score 18+ versus 19.9% for how-to promise hooks. Background: Glossier's "Loading... our biggest GRWM yet" (May 2025, URL verified, "about 40K likes") is the brand precedent; "skin prep" is a named 2026 TikTok trend (New Engen); Rhode's repost of Toni Bravo lists "under makeup as a hydrating skin prep" (June 2025). Holiday dating pressure: the cuffing-season debate (Western News, Nov 2026) and the "stigmatize being single" framing (Bebs) are in-window context. Caveat: no in-window 0% post with metrics exists in the notes; the format is tracker-reported.
+
+**Insight**
+Getting ready is where she rehearses the version of the night she wants, and the night rarely cooperates.
+
+**Platform and format**
+TikTok and Reels, same day. 20 seconds, 9:16. Loading-bar GRWM, faceless-capable (hands, mirror edge, shoulders, back of head) or a real woman from Shoot A.
+
+**Hook**
+Text at 0:00: "0%: getting ready for the holiday party he 'definitely wasn't invited to.'"
+Alternate: "0%: getting ready to be unbothered at a party I was told he'd skip."
+
+**Script / storyboard** (20 seconds; bar in the bottom third; percentage jumps on cuts)
+- 0:00 to 0:02 [0%]. Locked-off, eye level, mirror edge in frame. Bare face or shoulders and robe collar, bathroom counter, the bottle in its bottom-left seat. Text: "0%: getting ready for the holiday party he 'definitely wasn't invited to.'"
+- 0:02 to 0:04 [4%]. Hand lifts the bottle, two sprays toward camera-left, backlit so the cloud reads. No text about it. Bar ticks to 4%.
+- 0:04 to 0:07 [19%]. Moisturiser pressed in with fingertips. Text: "19%: 'he's not coming.' (he is coming.)"
+- 0:07 to 0:10 [38%]. Skin tint, hands only, cheek in the mirror edge. Text: "38%: deciding whether unbothered means more makeup or less."
+- 0:10 to 0:13 [57%]. Phone placed face-down on the counter. Text: "57%: his story: at the pregame."
+- 0:13 to 0:16 [76%]. Lip, one earring. Text: "76%: practising the face for 'oh hey, didn't know you'd be here.'"
+- 0:16 to 0:19 [100%]. Shoulders, coat on, hand on the door handle. Text: "100%: unbothered."
+- 0:19 to 0:20. Hard cut to the brand pastel; the bar flickers back to 99% with the word "(buffering)". Out.
+Pacing: 2.5 to 3 seconds per beat, cuts land on the percentage change, the spray is the shortest beat.
+
+**Visual direction**
+Grade: lifted blacks, warm whites, skin left honest. Base pastel on the bar and text; one accent, Cherry Glaze, on the lip or a nail, nowhere else. Real bathroom, no ring light in the mirror, no "content" posture. The bottle always bottom-left at 0% (lore). Reference in words: the first ten minutes of a night out shot like a quiet short film, not a tutorial.
+
+**Audio**
+Original: bathroom ambience, the spray hiss, a tap, one text-message chime at 57%. Optional low library track with a little tension in it. The tracked format has no fixed sound, so there is nothing to license from the trend.
+
+**Caption**
+"0%: the party he wasn't invited to. 100%: buffering. #grwm #holidayparty #skinprep"
+Pinned comment: "what's your 0% this week. we're taking requests."
+
+**Product presence**
+Background prop at 0%, two sprays at 4%, never named or explained. Claims check: no spoken or written claim; "#skinprep" is a usage context. Nothing is spec-gated because nothing is asserted.
+
+**Production method**
+Shoot A delivers the shared beats and the situation inserts for eight to ten episodes in one half day; this brief uses 3 hours of that shoot and 3 hours of edit, including building the 0% overlay (reusable for every episode). AI: the bar animation only. Real woman or hands only; no synthetic anything.
+
+**Variants**
+A (hook, from the same batch): "0%: getting ready for a 9am that could have been an email."
+B (ending): 100% is her on the couch in the robe, text: "100%: stayed home. he can wonder."
+
+**Success metric and kill/scale threshold**
+Primary: retention (watch-through) above the 23% Dash Social average; follows per 1,000 reach. Secondary: comments requesting a 0%. Scale: at 3x the provisional median views, two more 0% episodes from the batch within 72 hours. Rework rule from 8.3: if the retention graph shows the drop before 50% on episodes one and two, cut the format to 15 seconds.
+
+**Risk notes**
+Reads as an ad if the spray is lingered on or captioned: two seconds, no text. Reads as "pick me" if the man becomes the point; he is a plot device and she is the subject. Never mock her face or skin at 0%. No AI faces; hands only or a paid real woman. The cliffhanger ending can irritate; the pinned comment promises the next episode. "Girls' version" framing is banned here as everywhere.
+
+---
+
+### P04. We Noticed: every December PR box, translated (S9 We Noticed)
+
+**Objective**
+Establish the meta-commentary voice in week one, earn shares and meme-account reposts, and publicly commit BFRE to a no-brief seeding policy before any box is ever sent.
+
+**Evidence**
+In-window verified: the Rhode blue cake-pop arc ran Nov 20 to 30 with seven direct TikTok URLs in the beauty retrieval pass (curiosity Nov 20, copycat recipe Nov 20, "It Tastes Like Paint!" Nov 21, taste test Nov 22, "cake pop from hell" Nov 24, "influencers review" meta-critique Nov 26, recipe Nov 30). The only displayed metric in the cluster, "over 264K likes", sits on @teannaneshay's negative comedy review (Nov 24). A chip parody by @elle.nevaee "reportedly passed 8.6 million views by November 27" against the 4.2M origin reaction (secondary-reported, unattributed, URLs not indexed). The "PR script" claim circulated on X and was not verified; no Rhode statement was found. @rachelsboxes (Nov 26) bundled the reaction backlash with the "optimistical" discourse. Two YouTube Shorts framed it as "When Seeded Content Shows the Seam". Background: Sprout's finding that 30% of Gen Z want memes and skits from brands; Marketing Brew's 24-hours-to-a-few-days reaction rule. Rule from 1.3: never name a competitor.
+
+**Insight**
+She has watched forty identical unboxings this month and wants one account to admit it.
+
+**Platform and format**
+Both. TikTok and Reels: 16-second type-led video, 9:16. Instagram: the same six cards as a 4:5 carousel.
+
+**Hook**
+Card 1: "every december PR box, translated."
+Alternate: "things PR boxes say vs what they mean. (we're a skincare brand. we're allowed.)"
+
+**Script / storyboard** (16 seconds)
+- 0:00 to 0:02. Title card, brand pastel. Text: "every december PR box, translated." The word "translated" in Silver Shift chrome.
+- 0:02 to 0:05. Card. Text: "'curated just for you'" then, typed in after a beat: "= the same box as 400 people."
+- 0:05 to 0:08. Card. Text: "'we can't wait to see your reaction'" / "= please film the reaction."
+- 0:08 to 0:11. Card. Text: "'no pressure to post!'" / "= pressure to post."
+- 0:11 to 0:13. Card. Text: "'a little something'" / "= a trunk."
+- 0:13 to 0:16. Card. Text: "ours, if we ever send one: here is a bottle. say anything you want. including nothing." A small render of the bottle sits bottom-right (from the render pack).
+Under the cards, optional: ten seconds of own overhead b-roll, pastel tissue paper and an empty plain box, slow push. Pacing: 2.5 to 3 seconds per card; the translation types in after a half-second pause.
+
+**Visual direction**
+Clean type on the base pastel with white space; the single accent is Silver Shift chrome on one word. No competitor packaging, no navy, no blue sprinkles, nothing that visually points at the Rhode box. The only product in the post is BFRE's render on the last card. Reference in words: a glossary page from a magazine, typeset like a receipt.
+
+**Audio**
+Original: a typewriter click per translation over tissue-paper foley from the shoot, or a low deadpan library track. No trending sound.
+
+**Caption**
+"we noticed. you noticed. everyone noticed. #prunboxing #beautytok #skincare"
+Pinned comment: "if we ever send a box, the brief is 'say anything, including nothing.' screenshot this and hold us to it."
+
+**Product presence**
+Self-referential: one render on the final card. Claims check: none. The pinned comment is a policy, not a product claim.
+
+**Production method**
+2 hours on a laptop: Figma cards, CapCut assembly, the render from the pack (AI render of the bottle is permitted: product, not a person). Reusable: the translation-card template for every future We Noticed ("every sephora sale email, translated").
+
+**Variants**
+A (hook): "things beauty brands say vs what they mean. (we're a beauty brand.)"
+B (ending): "ours: we haven't sent any. we don't have 400 friends yet."
+
+**Success metric and kill/scale threshold**
+Primary: shares per 1,000 reach; mentions and reposts by meme accounts (search the caption line weekly). Scale: at 3x the provisional median, two follow-ups within 72 hours (the no-brief promise as a Story; "every sephora sale email, translated"). Kill: if below the median on shares after four episodes, We Noticed becomes reactive-only (inside the 24-hour to 3-day window when an industry moment breaks).
+
+**Risk notes**
+Punching down at creators is the failure mode; the translation targets box copy, never the women who film it, and no creator's face or reaction appears. Do not quote any real brand's copy verbatim. Cake-pop lesson: the parody won, but parodists were not brands; a brand doing this must include itself in the joke (card 6), and must then live by it (no scripted seeding, ever). "Optimistical" lesson: if someone later calls BFRE hypocritical, reply in the open within 24 hours, acknowledge the valid part first, pin the critical comment with the answer under it.
+
+---
+
+### P05. Then / Now: the 2014 bathroom selfie (S3 Then / Now)
+
+**Objective**
+Earn the follow with no product. Open the permissioned submission flywheel through the Stories question box. Set the lifestyle saves baseline.
+
+**Evidence**
+In-window verified: Pink Floyd's "Time" then-and-now ran in "more than 327,000 TikTok videos by Nov. 10" (Fast Company); "Losing our baby faces together" was at "roughly 313 videos and 66.7M views" by Dec 12 with @juju_des at about 2.8M (Virlo, aggregator; URL not captured); comment sections on these montages fill with "you look younger now" (On4t). The 2014 Tumblr revival is done "with irony or commentary, not purely imitation" (Aesthetics Wiki; Ad Pulse); Twilight's 18th anniversary (Nov 21) and the Avril and Hunger Games formats put the cohort's active nostalgia window at 2002 to 2014. Caveat carried from the notes: Teen Vogue and Wikipedia flag body-image concerns around the 2014 revival, so this series never touches bodies or weight.
+
+**Insight**
+She is kinder to the girl in the 2014 photo than that girl ever was to herself.
+
+**Platform and format**
+Reels first (the polished template layer), TikTok the same day. Nine seconds, 9:16. Two-frame hard cut.
+
+**Hook**
+Text at 0:00: "the girl who took this photo in 2014 would not believe the next slide."
+Alternate: "then: 11 products, none of them sunscreen."
+
+**Script / storyboard** (9 seconds)
+- 0:00 to 0:04. Frame A: a flash-lit 2014-style mirror selfie of a real woman (permissioned submission from a friend of the brand, written release covering both photos; or licensed stock; never AI-aged, never AI-generated), with one period tell visible (a phone case, a bathroom door, a Tumblr-era filter). Slow 5% push. Text, top band: "then: 11 products, none of them sunscreen."
+- 0:04 to 0:05. Hard cut to one frame of the base pastel. Silence.
+- 0:05 to 0:09. Frame B: the same woman now, daylight, phone camera, no filter. Text, top band: "now: 4 products, one of them a nap." Small print appears at 0:07: "send this to the friend who still has the 2014 photos."
+Pacing: the hard cut and the single frame of silence is the beat; nothing else moves.
+
+**Visual direction**
+Frame A stays raw (flash, grain, orange cast). Frame B is clean and unretouched. The type band is the only brand element; accent Moon Lilac on the "now" line. No bottle anywhere. Reference in words: two pages of the same girl's photo album, ten years apart, with a caption written by her best friend.
+
+**Audio**
+"Time" and the baby-faces original sound are major-label or user audio and are not assumed available to a business account. Use a commercial-library sentimental piano or strings cue that hard-stops on the cut and restarts under Frame B.
+
+**Caption**
+"she did her best with what the tumblr girls told her. #thenandnow #2014tumblr #girlhood"
+Pinned comment: "send yours to the question box on our story. we only post with your written yes, and we never age a photo with AI."
+
+**Product presence**
+No. Claims check: "4 products" is a routine count, not an outcome; the post never attributes any change to skincare.
+
+**Production method**
+3 hours: one hour sourcing the pair and the release, one hour building the Then / Now split (reusable), one hour edit. AI: none.
+
+**Variants**
+A (hook): "then: a 2014 bathroom. now: a 2026 bathroom. same girl, same sink."
+B (ending): "now: 4 products, and she still texts the girl she took this with."
+
+**Success metric and kill/scale threshold**
+Primary: saves and follows per 1,000 reach (lifestyle); the Dash Social 2.9% Instagram engagement floor applies. Secondary: comments; question-box submissions in the following seven days. Scale: at 3x the provisional median, two more Then / Now from submissions within 72 hours. Kill: four episodes, then rework the hook if below median saves.
+
+**Risk notes**
+Body image: never a body or weight comparison, faces and routines only, and the brand never writes "you look younger now" even when the comments do. AI-aging is banned. The 2014 photo needs a release even from a friend. Do not imply skincare caused anything. If a submitted "then" photo includes another person, crop or decline.

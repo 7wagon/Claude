@@ -8,7 +8,7 @@ Research window: November 15 to December 15, 2026. Prepared December 15, 2026 fo
 |---|---|---|
 | 01_viral_female_content_intelligence.md | Brief section 1. What women 18 to 30 shared and saved in the window, by theme, with the psychology and the audio ledger | ~7,400 words |
 | 02_competitor_and_picturestart_analysis.md | Brief section 2. Picturestart deconstructed, twelve brand profiles, the Rhode cake-pop case study, emerging accounts, benchmarks and whitespace | ~6,600 words |
-| 03_product_opportunity_face_mist.md | Brief section 3. Face mist and prebiotic consumer sentiment, repurchase drivers, demo formats, claims science, positioning lanes, language bank, compliance box | ~4,000 words |
+| 03_product_opportunity_face_mist.md | Brief section 3. Face mist and prebiotic consumer sentiment, repurchase drivers, demo formats, claims science, positioning lanes, language bank, compliance box | ~7,500 words |
 | 04_viral_content_database.md | Brief section 4. The post database in three tiers: verified direct links in window, trend-documented posts without a retrievable link, and posts corrected to out-of-window | ~15,700 words |
 | 05_bfre_content_strategy.md | Brief section 5. Thesis, content mix, twelve recurring series, comment operating system, conversion architecture, measurement, the Priority 15 | ~10,300 words |
 | 06a_content_calendar_days_01_15.md | Brief section 6. Days 1 to 15 (Dec 18, 2026 to Jan 1, 2027), 45 posts, all Priority 15 concepts slotted | long |
