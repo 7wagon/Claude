@@ -587,3 +587,160 @@ Legend: pillar tags in each block are Entertainment (E), Female lifestyle (L), B
 - **Intended emotional response:** Confidence about when to reach for it; nothing to decode.
 - **Primary performance metric:** Link taps, Stories sticker taps and TikTok Shop clicks; judged on orders.
 
+---
+
+## Day 13, Tuesday December 30 (the day before the night before; prep content lands)
+
+### D13-1 Your makeup isn't mid, your prep is
+- **Post ID and title:** D13-1, "your makeup isn't mid. your prep is. the ten-second patchy-foundation fix." Series: S2 0% (Before), shared with S7. **P07.** Pillar: Beauty culture (B).
+- **Platform:** Both, same day (TikTok 11am ET, Reels 6pm ET, ahead of NYE makeup).
+- **Exact opening hook:** "your makeup isn't mid. your prep is. ten seconds, real skin, no filter, and we're only going to say what you can see."
+- **On-screen text:** 1) "your makeup isn't mid. your prep is." 2) "left cheek: foundation on dry, un-prepped skin. right cheek: mist, 30 seconds, moisturiser, then the same foundation." 3) "same product. same hand. same light." 4) "what you're looking at: how the base sits. that's all we're claiming." 5) "0% is the step before. that's the whole brand."
+- **Visual direction:** One real woman (paid friend of the brand, real skin, texture visible, no smoothing), a split-face demo filmed in one continuous take with a locked camera and daylight: the left cheek gets foundation straight on; the right cheek gets one spritz, a pause with a visible 30-second counter in brand type, moisturiser, then foundation. A final slow push-in on both cheeks with no text over the skin. The 0% loading bar sits bottom third and fills only to 10% (the prep step), a wink to the series. Accent: Moon Lilac counter. 28 seconds.
+- **Caption:** "same foundation, same hand, same light. one side prepped (mist, 30 seconds, moisturiser), one side not. we're not telling you it lasts longer or looks like skin from the gods; we're showing you how it sits. make your own call. #skinprep #makeupprep #0percent #bfre"
+- **Recommended format:** Split-face real-skin demo, locked shot, type cards.
+- **Suggested audio:** Original audio (the spritz, the tap of a brush) under a licensed library track (low pulse).
+- **Production method:** Shot in the S2 batch session; 1.5 hours edit; the script contains no claim beyond "how the base sits," reviewed against the guardrails. Never retouch the skin.
+- **Product appears:** Yes, hero (the prep step).
+- **Intended emotional response:** The blame-reframe relief: her foundation was not the problem, and the fix is one step she already half-does.
+- **Primary performance metric:** Saves (a how-to she will come back to tomorrow afternoon) and link taps; secondary: shares to a friend doing NYE makeup.
+
+### D13-2 The Receipt: getting ready for New Year's Eve
+- **Post ID and title:** D13-2, "receipt: getting ready for new year's eve." Series: S1 The Receipt (template post, mid-month). Pillar: Entertainment (E).
+- **Platform:** Reels first (still and carousel), TikTok photo-mode same day.
+- **Exact opening hook:** "receipt: getting ready for new year's eve. itemised."
+- **On-screen text (one receipt, top to bottom):** "BFRE / receipt: getting ready for new year's eve / 12.31.2026" / "lashes ........ 45 min" / "hair ........ 50 min" / "the dress ........ 4 tries" / "the other dress ........ 1 try, the one" / "'I'm leaving in 5' ........ 25 min" / "the mist ........ 4 seconds" / "group chat outfit approval ........ 11 min" / "photo for the person who isn't coming ........ 1, deleted" / "actual departure ........ 10:48pm" / "subtotal ........ 2 hrs 51 min" / "tip ........ to the friend who said 'you look amazing' through the door" / "total ........ worth it" / "RETURNS: not accepted after midnight."
+- **Visual direction:** A rendered thermal-paper receipt, slightly curled, on a Soft Butter ground, dot leaders and monospaced type, the brand mark where the store logo would be, a Cherry Glaze "PAID" stamp slightly off-register. Reels version: the receipt prints upward over six seconds with a printer sound. Carousel version: three crops of the same receipt.
+- **Caption:** "itemised. the four seconds are ours, the rest is yours. screenshot and fill in your own totals. #newyearseve #gettingready #bfre"
+- **Recommended format:** Receipt template still (animated print-out on Reels, carousel crops on IG).
+- **Suggested audio:** Original audio (receipt printer sound effect, licensed) or licensed library track (brisk); the Wrapped audio cluster is past its window.
+- **Production method:** Laptop, 45 minutes in the S1 receipt template (AI texture for the paper curl only).
+- **Product appears:** No bottle; one text line item ("the mist, 4 seconds").
+- **Intended emotional response:** Fond recognition of the gap between "leaving in 5" and 10:48pm.
+- **Primary performance metric:** Shares/sends and screenshot reshares to Stories; secondary: saves for tomorrow.
+
+### D13-3 Anonymous ep. 3: the New Year's Eve plus-one
+- **Post ID and title:** D13-3, "anonymous: my best friend uninvited me as her plus-one for new year's." Series: S5 Anonymous. Pillar: Female lifestyle (L).
+- **Platform:** Both, 7pm ET.
+- **Exact opening hook:** "anonymous: I was my best friend's plus-one for new year's eve until her boyfriend of six weeks needed the spot."
+- **On-screen text:** Card 1: "anonymous: I was my best friend's plus-one for new year's eve until her boyfriend of six weeks needed the spot." Card 2: "she said 'you understand, right?' I said yes. I do not." Card 3: "now I'm going alone to a party where I know one person, and that person is her." Card 4: "am I wrong for going anyway and being extremely fine about it in front of him?" Card 5: "what would you do. be honest."
+- **Visual direction:** Submission card template over slow b-roll of a dress on a hanger on a door, a phone screen-down on a bed, a pair of heels by the door; evening lamp light. "Anonymous" tag in Cherry Glaze. 16 seconds.
+- **Caption:** "episode three. go and be extremely fine, or stay home and be honest about it. the question box is open and so is the comment section. #anonymous #newyearseve #bestfriend"
+- **Recommended format:** Text-over-b-roll confession, open question.
+- **Suggested audio:** Licensed library track (quiet, a little wry) or original room tone.
+- **Production method:** Laptop, 10 minutes of b-roll, 25 minutes edit; real submission preferred and de-identified.
+- **Product appears:** No.
+- **Intended emotional response:** The urge to defend a stranger; the plus-one betrayal is universal.
+- **Primary performance metric:** Comments per 1,000 reach (team "go" vs team "stay"); secondary: question-box submissions over the holiday.
+
+---
+
+## Day 14, Wednesday December 31, New Year's Eve
+
+### D14-1 0%: getting ready for a New Year's Eve I agreed to in October
+- **Post ID and title:** D14-1, "0%: getting ready for a new year's eve I agreed to in october." Series: S2 0% (Before). Pillar: Beauty culture (B).
+- **Platform:** Both, TikTok 4pm ET and Reels 5pm ET (the getting-ready hour).
+- **Exact opening hook:** "0%: getting ready for a new year's eve I agreed to in october when I was a different, more optimistic woman."
+- **On-screen text (loading bar captions):** "0%: getting ready for a new year's eve I agreed to in october when I was a different, more optimistic woman." / "3%: the mist. the one calm part." / "15%: 'what time are you getting there' (I am not there. I am here. in a towel.)" / "32%: the lashes, attempt one." / "33%: the lashes, attempt two." / "49%: the dress from the receipt. the one." / "64%: a friend arrives to 'help' and sits on the bed with my wine." / "80%: 'ok we're actually leaving.' (we are not.)" / "97%: the photo in the hallway mirror, nine takes, the first one." / "100%: out the door. 10:48pm, as itemised."
+- **Visual direction:** The series signature: bare skin, robe, eye patches, bottle bottom-left of the counter at 0%; then a faster cut rhythm than D02-2 as the percentage climbs; the beat drop lands on the 49% dress reveal (filmed on the real woman from the back and in a mirror, or on hands and hem for the faceless cut). Warm practicals, a Silver Shift sequin clutch as the accent. The bar fill colour is Moon Lilac. 24 seconds.
+- **Caption:** "agreed to in october. regretted in december. dressed by 10:48. 0% is the only honest part. happy new year from the before. #grwm #newyearseve #0percent #bfre"
+- **Recommended format:** Loading-bar GRWM with a beat-drop reveal.
+- **Suggested audio:** Tate McRae "Housewife" via the commercial music library (the one sound with verified glow-up and outfit-reveal usage at scale in the window, 277K to 430K videos per trackers; its beat drop fits the reveal); fallback: licensed library track with a clear drop at the 49% cut.
+- **Production method:** From the S2 batch shoot; 1.5 hours edit; the reveal cut is timed to the audio.
+- **Product appears:** Yes, background prop (0% corner and the 3% spritz).
+- **Intended emotional response:** The specific dread-into-delight arc of a night out you did not want until you were dressed.
+- **Primary performance metric:** Watch-through past the 50% bar and follows per 1,000 reach; secondary: shares ("this is us right now").
+
+### D14-2 Small Print: kinda chic to go into the new year with the same face
+- **Post ID and title:** D14-2, "kinda chic to go into the new year with the same face." Series: S11 Small Print (the P14 sibling). Pillar: Entertainment (E).
+- **Platform:** Both, 11pm ET (the midnight scroll).
+- **Exact opening hook:** "kinda chic to go into the new year with the same face."
+- **On-screen text:** Slide 1: "kinda chic to go into the new year with the same face." Slide 2: "kinda chic to have no skin resolutions." Slide 3: "kinda chic to kiss someone at midnight and not fix your lipstick after." Slide 4: "kinda chic to be home by 12:40." Slide 5: "see you in 2027. same face."
+- **Visual direction:** The Small Print house style from D01-2: five pastel cards, small centred lowercase type, the word "chic" in Silver Shift chrome. Slide 5 adds a small type-set "12:00" in Cherry Glaze. Carousel; Reels version flips the cards on a slow beat.
+- **Caption:** "same face, new year. that's the plan. #kindachic #newyearseve #bfre"
+- **Recommended format:** Photo carousel, five slides.
+- **Suggested audio:** Licensed library track (midnight-ish, soft); carousel silent.
+- **Production method:** Laptop, 20 minutes, template.
+- **Product appears:** No.
+- **Intended emotional response:** Relief from the "new year, new skin" instruction before it starts tomorrow.
+- **Primary performance metric:** Shares/sends and comment completions.
+
+### D14-3 BEFORE, issue 01: the zine
+- **Post ID and title:** D14-3, "BEFORE, issue 01. december 2026." Series: S8 BFRE Picks (monthly zine carousel). Pillar: Aspirational editorial (A).
+- **Platform:** Instagram carousel (10 slides) at 1pm ET; TikTok as a page-flip video of the same spreads; pinned to the grid's top row through January.
+- **Exact opening hook:** "BEFORE, issue 01. everything that happened before we walked out the door this december."
+- **On-screen text (page headers):** Slide 1 (cover): "BEFORE / issue 01 / december 2026 / the getting-ready issue." Slide 2 (contents): "p.2 the 4:47 window / p.4 a receipt / p.5 the 2014 mirror / p.6 five films, one hill / p.8 the 9-step girl / p.9 the basket / p.10 one object." Slide 3: "p.2 the 4:47 window." (the D04-3 render, printed) Slide 4: "p.4 receipt: new year's eve." (the D13-2 receipt) Slide 5: "p.5 then / now. the 2014 mirror." (a new permissioned then/now pair) Slide 6: "p.6 five films where the getting-ready scene is the best scene." (two of the D10-1 stills, re-laid) Slide 7: "p.8 the 9-step girl, the zero-step girl, the girl who brought the mist." (three frames from the Sleepover pilot) Slide 8: "p.9 the basket, for the friend who says she's fine." (overhead) Slide 9: "p.10 one object. 100 mL. exactly the legal limit." (the bottle on a hotel sink among a claw clip, a hair tie, a boarding pass) Slide 10 (back cover): "issue 02: january. the reset issue. (nothing resets. we'll explain.)"
+- **Visual direction:** A real zine layout (InDesign or Figma, printed-paper texture, visible gutter, page numbers, hairline rules, small caps): the month's best frames re-laid as magazine spreads so the carousel reads as Hard Copy, not a recap reel. Palette: the brand pastels as page grounds, one Moss Boss green page (the Sleepover spread), Cherry Glaze folios. The bottle appears once, on p.10, as an object among objects. The TikTok version is a filmed page-flip of a printed proof (print five copies; they become Close Friends giveaways).
+- **Caption:** "issue 01. ten pages of what happened before we walked out the door this month. we printed five. close friends get them. issue 02 is the reset issue, in which nothing resets. #zine #hardcopy #bfre"
+- **Recommended format:** Photo carousel styled as a printed zine; page-flip video on TikTok.
+- **Suggested audio:** Licensed library track (paper, soft piano) for the flip video; carousel silent.
+- **Production method:** Laptop layout 4 hours from existing assets; one print run of five copies at a local printer; 20-minute flip shoot.
+- **Product appears:** Yes, background prop (p.10, one object among objects).
+- **Intended emotional response:** The feeling of a magazine you would keep; the brand as an editorial world with the product as one page in it.
+- **Primary performance metric:** Saves and profile visits; secondary: Close Friends sign-ups prompted by the print copies.
+
+---
+
+## Day 15, Thursday January 1, 2027 (the reset day; the account refuses the reset)
+
+### D15-1 Small Print: nothing reset at midnight
+- **Post ID and title:** D15-1, "happy new year. nothing about your skin reset at midnight." Series: S11 Small Print. Pillar: Beauty culture (B).
+- **Platform:** Both, 10am ET.
+- **Exact opening hook:** "happy new year. nothing about your skin reset at midnight."
+- **On-screen text:** Card 1: "happy new year. nothing about your skin reset at midnight." Card 2: "(nothing about ours did either.)" Card 3: "it's the same skin. it needs the same things it needed yesterday: water, something to hold it there, sunscreen, sleep." Card 4: "no 'new year new skin' here. just the same mist, before everything, like yesterday." Card 5: "see you tomorrow. and the day after."
+- **Visual direction:** Type-led on Soft Butter, the small-type-big-margin Small Print layout, "midnight" struck through in Cherry Glaze. Card 4 includes a single hairline illustration of the bottle (type-weight line drawing, not a photo). 10 seconds.
+- **Caption:** "same skin, same needs, same us. the only thing that changed is the year. #newyear #skincare #bfre"
+- **Recommended format:** Text-on-screen Reel, contrarian single idea.
+- **Suggested audio:** Licensed library track (calm) or original.
+- **Production method:** Laptop, 25 minutes, template.
+- **Product appears:** No (a line drawing in the type system, not the product).
+- **Intended emotional response:** Relief and a little loyalty: a brand that will not sell her a reset.
+- **Primary performance metric:** Shares/sends and saves; secondary: comments agreeing (and disagreeing).
+
+### D15-2 Behind the Bottle: what even is a prebiotic for skin?
+- **Post ID and title:** D15-2, "what even is a prebiotic for skin? honestly, here's the state of the evidence." Series: S7 Behind the Bottle. Pillar: Educational skincare (Ed).
+- **Platform:** TikTok first (voiced), Reels and an 8-slide carousel two days later (January 1 is a search day; the carousel should be built for saves).
+- **Exact opening hook:** "our product says 'prebiotic' on it. a third of women in one survey didn't know what that means. honestly, here's the state of the evidence, including the parts that don't flatter us."
+- **On-screen text:** 1) "what even is a prebiotic for skin? the state of the evidence, january 2027." 2) "a prebiotic, in food, is something that feeds the good microbes you already have. in skincare, it's an ingredient chosen with your skin's microbes in mind." 3) "what we use: [named prebiotic ingredient from the spec sheet]." 4) "what the science says, honestly: reviews published in 2025 and 2026 call the evidence for finished prebiotic skincare products 'limited' and 'preliminary.' some specific ingredients have controlled human data; not every product carrying the word does." 5) "so we don't say 'restores your microbiome' or 'balances your skin's bacteria.' we can't." 6) "what we do say: formulated with a prebiotic, because we chose one on purpose, and because it's a conversation we'd rather have in the open." 7) "it is not a probiotic. there's nothing alive in the bottle. that's a different word and a different claim." 8) "the reason to use the mist is still the reason from last week: humectants, a fine spray, the step before. prebiotic is the footnote. we're making the footnote legible." 9) "ask us the next one."
+- **Visual direction:** Desk overhead, the printed review abstracts with the words "limited" and "preliminary" underlined in pen, the bottle, the spec sheet. Moon Lilac highlighter callouts. Unhurried, 50 seconds. Carousel: eight zine pages in the S7 style.
+- **Caption:** "our bottle says prebiotic, so here's what that word can and cannot carry. the evidence for finished prebiotic skincare is called 'limited' and 'preliminary' by the 2025 and 2026 reviews; some ingredients have human data, not every product does. we don't say 'restores your microbiome.' we say formulated with [ingredient], and we'd rather you understood the footnote than believed a headline. the mist still earns its place on humectants and the step before. #behindthebottle #prebiotic #skincarescience"
+- **Recommended format:** Voiced faceless explainer plus a save-built carousel.
+- **Suggested audio:** Original audio / voiceover.
+- **Production method:** Same desk session; the ingredient is named exactly as the Selfnamed documentation names it and the review language is quoted, not paraphrased; 2.5 hours edit including the carousel. If the spec sheet does not identify the prebiotic ingredient by name, this episode is held until it does.
+- **Product appears:** Yes, hero.
+- **Intended emotional response:** Educated trust: the word on the bottle explained, downgraded to a footnote by the brand itself, which makes everything else it says more believable.
+- **Primary performance metric:** Saves and retention; secondary: profile visits and the count of "so what does it do then" comments, which the next Comments Dept. episode answers.
+
+### D15-3 We Noticed: January 1, every beauty brand, translated
+- **Post ID and title:** D15-3, "january 1, every beauty brand, translated." Series: S9 We Noticed. Pillar: Entertainment (E).
+- **Platform:** Both, 2pm ET; TikTok voiced, Reels type-only.
+- **Exact opening hook:** "january 1. every beauty brand's caption today, translated. (ours is the last one.)"
+- **On-screen text:** 1) "january 1. every beauty brand's caption today, translated." 2) "'new year, new routine' = we have inventory" 3) "'your 2027 skin starts today' = your 2026 skin was fine and we both know it" 4) "'reset ritual' = buy three things" 5) "'we're so grateful for this community' = Q4 was strong" 6) "'drop your skincare goals below' = the engagement is for us" 7) "'the glow-up starts now' = the same skin you went to bed with" 8) "ours, today: 'nothing reset at midnight.'" 9) "translation: nothing reset at midnight. we're still trying."
+- **Visual direction:** The We Noticed template (Soft Butter ground, Cherry Glaze equals signs). Card 8 is a real screenshot of BFRE's own D15-1 post from that morning. No competitor names or logos. 16 seconds.
+- **Caption:** "translated. including ours. #newyear #beautymarketing #bfre"
+- **Recommended format:** Text-on-screen translation list, optional deadpan voiceover.
+- **Suggested audio:** Original audio / voiceover; Reels: licensed library track (dry).
+- **Production method:** Laptop, 35 minutes in the template; screenshot taken after D15-1 publishes.
+- **Product appears:** No.
+- **Intended emotional response:** The collective eye-roll at January marketing, with the account laughing at itself first.
+- **Primary performance metric:** Shares/sends per 1,000 reach; secondary: mentions by meme and marketing accounts.
+
+---
+
+## Production notes for Days 1–15
+
+**Shoot days required before Dec 18 (everything else is laptop-only):**
+1. **Sleepover pilot** (S6): half day, cinema camera, three paid friends of the brand, one apartment; yields D09-2 plus the cutdown bank for Days 16 to 30.
+2. **0% batch** (S2): half day, one or two real women, one bathroom; yields D02-2, D13-1, D14-1 and two spare "before" states.
+3. **Keep Smiling faces** (S4): 45 minutes, one woman, three wardrobe changes (office, hallway, sofa); yields D02-1, D04-2, D11-3 and two spares.
+4. **Desk session** (S7 and S10): half day, overhead rig, the bottle, printed spec sheet, printed derm quotes and review abstracts, the receipt prop, the glass slide macro; yields D05-2, D06-3, D09-3, D11-2, D12-2, D15-2.
+5. **Tabletop and overhead** (direct and S12): two hours; yields D03-3, D05-3, D06-1, D10-3, D10-2, D12-3 and the D04-1 gag.
+6. **Doorway slow-mo** (D06-2): 45 minutes at a suburban door with two or three friends.
+
+**Templates to build once in week zero:** the We Noticed translation pair; the Small Print small-type card; the Anonymous submission card; the 0% loading bar; the Receipt (thermal paper); the Wrapped card stack; the Comments Dept. comment card; the zine page grid. These are the account's recurring "characters" in the TikTok Next sense; every one of them is reused at least twice in this half.
+
+**Claims hygiene checklist applied to every product-adjacent post above (D03-3, D05-2, D06-3, D09-3, D11-2, D12-1, D12-2, D12-3, D13-1, D15-2):** no microbiome outcome language; no "probiotic"; nothing on breakouts or acne; no makeup-hold duration; no "medical-grade," "clinical-grade," "dermatologist-recommended," "hypoallergenic" or "for sensitive skin"; "fragrance-free" and "alcohol-free" appear only where marked **[spec check]** and are deleted if the Selfnamed sheet does not confirm them; the humectant and the prebiotic ingredient are named only as the sheet names them; D13-1 claims nothing beyond "how the base sits."
+
+**Trend-timing watch items for the week of Dec 22:** check Virlo's 7-day creator count and WoW figure for Panem before D04-2 posts (if negative, swap the sound for original audio and keep the cards); confirm "I'm With You" is still Rising before D06-2; confirm "Housewife" and the recap sound are still active before D10-2 and D14-1; treat any format showing a negative WoW number as closed.
+
+**Carry-forward into Days 16–30:** Sleepover cutdowns weekly from Day 16; Anonymous episode 4 from real submissions by Day 17; Comments Dept. episode 4 built from the best "so what does it do then" comment under D15-2; a Then / Now from permissioned submissions collected via the Day 1 question box; product-visible share drops to roughly 22% to land the month at 30%; direct product posts stay in Stories except the two feed slots already used.

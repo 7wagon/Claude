@@ -398,3 +398,337 @@
 - **Intended emotional response:** "this is the chat right now" recognition.
 - **Primary performance metric:** Shares per 1,000 reach.
 
+---
+
+## Day 24, Sunday January 10
+
+### D24-1 Then/Now: the body spray cloud
+- **Post ID and title, series tag, content pillar:** D24-1, "Then/Now: the body spray cloud." Series S3 Then/Now, lane (b) beauty-culture then/now. Pillar: Female lifestyle.
+- **Platform:** Instagram Reels first, TikTok Monday.
+- **Exact opening hook:** Left frame, type: "then: 2008. the body spray cloud you walked through before first period."
+- **On-screen text:** 1) "then: 2008. the body spray cloud you walked through before first period." 2) "now: eyes closed, three seconds, no cloud, no one in the hallway knows." 3) "then: you could taste it. now: you can't smell it, which is the point." 4) "then: a sticky mirror and a sister banging on the door. now: a quiet bathroom and nobody banging on anything, which is its own kind of grief." 5) "send this to whoever shared the hallway."
+- **Visual direction:** Two frames, hard cut. "Then" is a recreated still life, no faces: a 2008-coded bathroom counter (a pastel flip phone prop, a flat iron with a scorched cord, a translucent body-spray can with the label removed, a sticky-looking mirror) lit with a hard on-camera flash. "Now" is the brand's bathroom set in soft daylight, a hand, a glass of water, nothing else on the counter. No brand names, no product in frame (the series rule). Brand type overlay, one Moss Boss accent on "now." 14 seconds.
+- **Caption:** "the hallway knew. the hallway always knew. #thenandnow #2008 #girlhood"
+- **Recommended format:** Vertical video, 14 seconds, two-frame montage.
+- **Suggested audio:** Licensed library track (sentimental, a little wry). Not Pink Floyd "Time" unless the tracker still shows positive WoW (see D20-1).
+- **Production method:** 30-minute prop shoot with a flash, 40-minute edit.
+- **Product appears:** No.
+- **Intended emotional response:** The smell-memory flinch, then the quiet "oh."
+- **Primary performance metric:** Comments and saves per 1,000 reach (the comment section will fill with scent names; let it).
+
+### D24-2 Comments Dept: don't buy it in January
+- **Post ID and title, series tag, content pillar:** D24-2, "Comments Dept: don't buy it in January." Series S10 Comments Dept. Pillar: Beauty culture.
+- **Platform:** TikTok (voiced), Reels Tuesday.
+- **Exact opening hook:** Comment card: "respectfully a $__ mist during no-spend january is insane" then spoken: "fair. don't buy it in january."
+- **On-screen text:** 1) The comment card (real comment, handle removed; price field shows whatever the commenter wrote). 2) "fair. don't buy it in january." 3) "use what you have. here's the free version of the main thing we do: wash your face, don't dry it all the way, moisturizer within a minute." 4) "that's the prep. it's not as nice. it works." 5) "when you run out of whatever you're using, we'll be here. we're not going anywhere. it's a mist, not a drop." 6) "next question."
+- **Visual direction:** Comment card top third. Below: a plain sink, a hand splashing water, a towel barely patted, a moisturizer tub (label away). The BFRE bottle is deliberately not in frame; the empty counter is the point. Brand type, Silver Shift accent on "free." 20 seconds.
+- **Caption:** "no-spend january is a good idea. here's the free version of what we do. #commentsdept #nospendjanuary #skincare"
+- **Recommended format:** Vertical video, 20 seconds, comment-as-hook, anti-sell answer.
+- **Suggested audio:** Original audio: voiceover and running water.
+- **Production method:** 15-minute sink shot, 30-minute edit; reply drafted within 24 hours of the real comment.
+- **Product appears:** No (by design; the restraint is the message).
+- **Intended emotional response:** Disarmed trust: "did a brand just tell me not to buy it."
+- **Primary performance metric:** Comments per 1,000 reach and reply-to-follow conversion; expect this to out-follow the demo posts, per the Dieux and @ginaseooo signals in Part 5.
+
+### D24-3 The Kit: the Sunday reset
+- **Post ID and title, series tag, content pillar:** D24-3, "The Kit: the Sunday reset." Series S12 The Basket, January "kit" variant. Pillar: Female lifestyle.
+- **Platform:** Instagram Reels and TikTok, Sunday 5pm.
+- **Exact opening hook:** Overhead, hands placing the first item, type: "what's in the kit for the sunday reset when you have to be a person again tomorrow."
+- **On-screen text:** Items placed one by one with labels: 1) "a glass of water (you will drink it this time)" 2) "the mist (because you will not drink the water)" 3) "the sheet mask from the 2026 season (expires in march. use it.)" 4) "a notebook for the list you will write and not look at" 5) "your phone, face down, under the notebook" 6) "a hair tie that isn't the stretched one" 7) Final frame: "the sunday reset kit. see you tomorrow (monday)."
+- **Visual direction:** Overhead build on a pastel tray, hands only, tissue paper in Soft Butter, the accent a Moss Boss ribbon tied around the notebook. The bottle is one item among six, placed second, never held to camera. Final frame is the finished tray with the type label. 24 seconds.
+- **Caption:** "the sunday kit. the water is aspirational. the mist is realistic. link in stories if you want the realistic one. #sundayreset #thekit #bfre"
+- **Recommended format:** Vertical video, 24 seconds, overhead build with labels.
+- **Suggested audio:** Licensed library track (soft, domestic, a little lazy) under the real sound of objects being set down.
+- **Production method:** One-hour overhead shoot (batch two kits: this and a spare "the plane kit" for a Stories-only use on Jan 15), 45-minute edit.
+- **Product appears:** Yes, background prop, one item among six; price never mentioned in the video.
+- **Intended emotional response:** Cosy competence; the "making one of these for myself" save.
+- **Primary performance metric:** Saves per 1,000 reach; Stories link taps; count of audience kits tagging BFRE.
+
+---
+
+## Day 25, Monday January 11: the resolutions wobble
+
+### D25-1 Keep Smiling: gym, week two
+- **Post ID and title, series tag, content pillar:** D25-1, "Keep Smiling: gym, week two." Series S4 Keep Smiling (evergreen variant). Pillar: Entertainment.
+- **Platform:** TikTok first (6:30am, the gym-time scroll), Reels at lunch.
+- **Exact opening hook:** Type over a composed face: "the girl who has been coming to this gym for four years, to me, on day 11 of my new life: 'you're doing so great!!'"
+- **On-screen text:** 1) "the girl who has been coming to this gym for four years, to me, on day 11 of my new life: 'you're doing so great!!'" 2) "me, who has already decided this is the last day:" 3) (spoken, captioned) "thank you. see you tomorrow." 4) (small, below) "I will not see her tomorrow."
+- **Visual direction:** A real woman in a locker room mirror edge (paid performer; or faceless: a gym bag and a towel with the composed smile implied by a licensed still of a woman in athletic wear from the 2002 to 2014 film band). The smile holds, the eyes do not. One Cherry Glaze accent on "tomorrow." 7 seconds.
+- **Caption:** "day 11. the arc is over. the gym girl is eternal. #keepsmiling #january #resolutions"
+- **Recommended format:** Vertical video, 7 seconds, deadpan held smile with a spoken line.
+- **Suggested audio:** Original audio: the line, flat, then a locker closing.
+- **Production method:** 15-minute shoot (a locker room at a gym that agrees, or the brand bathroom dressed with a gym bag), 15-minute edit.
+- **Product appears:** No.
+- **Intended emotional response:** The guilty laugh of someone who skipped today.
+- **Primary performance metric:** Shares per 1,000 reach.
+
+### D25-2 Expert stitch: the minimum viable January routine
+- **Post ID and title, series tag, content pillar:** D25-2, "Expert stitch: the minimum viable January routine." Series S7 Behind the Bottle (reactive expert-stitch lane). Pillar: Educational skincare.
+- **Platform:** TikTok (stitch), with a standalone Reels re-cut (no stitched footage) on Wednesday.
+- **Exact opening hook:** The first 3 seconds of the stitched clip (chosen Monday morning: the week's most-viewed "new year skin reset" or "10-step January routine" video from the tracker, creator credited, no mockery), then BFRE's voice: "she's right that january is hard on skin. here's the smallest routine that still counts."
+- **On-screen text:** 1) (stitch) 2) "she's right that january is hard on skin. here's the smallest routine that still counts." 3) "morning: rinse or gentle cleanse, something hydrating on damp skin, moisturizer, sunscreen (yes, in january, the window is right there)." 4) "night: cleanse, moisturizer. that's it. anything else is a bonus, not a requirement." 5) "where a mist fits: the 'something hydrating on damp skin' step, if you want it. a splash of water and a fast moisturizer also counts." 6) "the ten-step routine isn't wrong. it's optional. in january, optional is a kindness."
+- **Visual direction:** Stitch for the opening 3 seconds, then the overhead desk: four objects in a row (cleanser, mist, moisturizer, sunscreen; non-BFRE items label-away), a hand tapping each as it is named. Brand type, Moon Lilac accent on "optional." 32 seconds.
+- **Caption:** "the minimum viable january routine. agreeing with the valid part first, always. #skincare #january #stitch"
+- **Recommended format:** TikTok stitch, 32 seconds; Reels standalone, 28 seconds.
+- **Suggested audio:** Original audio: the stitched clip's own audio for 3 seconds, then BFRE's voiceover.
+- **Production method:** Monday morning tracker check, 20 minutes; desk shoot 20 minutes (reuse the D19-1 table); edit 1 hour. Rule from Part 5, 4.1: agree with the valid part first; never stitch a creator to dunk on her.
+- **Product appears:** Yes, background prop, one object of four, named once as optional.
+- **Intended emotional response:** Permission to do less.
+- **Primary performance metric:** Saves per 1,000 reach and retention above 23%.
+
+### D25-3 Resolution status, day 11
+- **Post ID and title, series tag, content pillar:** D25-3, "Resolution status, day 11." Series S11 Small Print (loading-bar template reused as a gag). Pillar: Entertainment.
+- **Platform:** Instagram Reels first, TikTok same evening.
+- **Exact opening hook:** Type card with a loading bar that is visibly going backwards: "2027 resolutions, day 11: a status report."
+- **On-screen text:** 1) "2027 resolutions, day 11: a status report." 2) "gym: 2 of 11 days. bar at 18%." 3) "water: 'ongoing.' bar is a question mark." 4) "not texting him: broken january 4, 11:52pm. bar has left the chat." 5) "skincare: the only one standing. 11 of 11. because it takes three minutes and I was already in the bathroom." 6) "the secret to a resolution is being in the room already."
+- **Visual direction:** Five brand-type cards; each carries its own small loading bar in a different state (filling, stalled, a question mark, an empty bar with a "left the chat" label, a full bar in Moss Boss). The last card sits over a 2-second shot of the brand bathroom with the light on. 12 seconds.
+- **Caption:** "11 of 11. the bathroom carried. #resolutions #january #smallprint"
+- **Recommended format:** Vertical video, 12 seconds, type-led status gag.
+- **Suggested audio:** Original audio: a soft error tone for the broken bars, a single chime for the full one.
+- **Production method:** Laptop, 30 minutes with the loading-bar template.
+- **Product appears:** No.
+- **Intended emotional response:** Self-recognition; a tiny pride.
+- **Primary performance metric:** Shares per 1,000 reach.
+
+---
+
+## Day 26, Tuesday January 12
+
+### D26-1 Anonymous: "what did you do to your skin over break"
+- **Post ID and title, series tag, content pillar:** D26-1, "Anonymous: 'what did you do to your skin over break.'" Series S5 Anonymous. Pillar: Female lifestyle.
+- **Platform:** TikTok and Reels, Tuesday evening.
+- **Exact opening hook:** Submission card: "anonymous: my coworker asked what I 'did to my skin over break.' in a tone. I did nothing. I slept ten hours a night for nine days."
+- **On-screen text:** 1) "anonymous: my coworker asked what I 'did to my skin over break.' in a tone. I did nothing. I slept ten hours a night for nine days." 2) "she wants a product name. the product is PTO." 3) "if I say 'sleep' she'll think I'm gatekeeping. if I make up a serum she'll buy it and it won't work and that's on me." 4) "do I lie, tell the truth, or say 'water' like a celebrity?" 5) "she's still waiting. help."
+- **Visual direction:** Submission template over own b-roll: an office kitchen, a mug, a window with grey January light; then a cut to an unmade bed in soft daylight (the brand's Sleepover set). Soft Butter card, Cherry Glaze underline on "the product is PTO." 15 seconds.
+- **Caption:** "the product is sleep. she will not accept this. what do you say. #anonymous #backtowork #skincare"
+- **Recommended format:** Vertical video, 15 seconds, three-beat text story with an open question.
+- **Suggested audio:** Original audio: office hum, a kettle click; or a licensed library track (light, dry comedy).
+- **Production method:** Laptop, 35 minutes.
+- **Product appears:** No.
+- **Intended emotional response:** The "say water like a celebrity" laugh; a forward to the coworker who asked.
+- **Primary performance metric:** Comments per 1,000 reach (three-way vote).
+
+### D26-2 The 3pm desk mist
+- **Post ID and title, series tag, content pillar:** D26-2, "The 3pm desk mist." Direct product (demo). Pillar: Direct product marketing.
+- **Platform:** TikTok (post at 2:55pm ET) and Reels; Stories with the link at 3pm.
+- **Exact opening hook:** Spoken, over a real desk: "it's 3pm, the heating has been on since 7, and your face has noticed. this takes ten seconds."
+- **On-screen text:** 1) "3pm. heating on since 7am. ten seconds." 2) "eyes closed, arm's length, one pass." 3) "don't rub it. let it sit. go back to the spreadsheet." 4) "what it's doing: adding water plus humectants to skin that's been sitting in dry air for eight hours. it feels cool. that's the whole trick." 5) "what it isn't doing: fixing the office. we can't fix the office." 6) "100 mL. it lives in the desk drawer."
+- **Visual direction:** A real office desk (the brand's own or a borrowed one), fluorescent light left as-is, a radiator, a spreadsheet on the monitor, a real woman (paid performer) seen from the shoulder up and behind, so the face is partial; the mist pass is filmed from the side, backlit by the window so the veil reads. A hand returns the bottle to a drawer with a pen cup and a granola bar. Brand type, Silver Shift accent. 20 seconds.
+- **Caption:** "the 3pm pass. ten seconds. back to the spreadsheet. link in stories. #facemist #desk #bfre"
+- **Recommended format:** Vertical video, 20 seconds, real-time demo.
+- **Suggested audio:** Original audio: keyboard, the spray, the radiator; no music.
+- **Production method:** 30-minute shoot in the D20-3 performer session or a separate office visit, 45-minute edit. Claims pass: humectant hydration and cooling feel only; no barrier, no hours, no "sets."
+- **Product appears:** Yes, hero.
+- **Intended emotional response:** "I want that in my drawer."
+- **Primary performance metric:** Link taps and Stories sticker taps; TikTok Shop clicks. Cost per order, not engagement.
+
+### D26-3 My humidifier and I
+- **Post ID and title, series tag, content pillar:** D26-3, "My humidifier and I." Series S11 Small Print (passenger-seat absurdism register). Pillar: Entertainment.
+- **Platform:** Instagram Reels first, TikTok same night.
+- **Exact opening hook:** Type over a humidifier puffing on a nightstand: "my humidifier and I have a stronger relationship than I've had with any man since 2023."
+- **On-screen text:** 1) "my humidifier and I have a stronger relationship than I've had with any man since 2023." 2) "he shows up every night. he's quiet. he's a little damp. I love him." 3) "january, a love story."
+- **Visual direction:** A humidifier on a pastel nightstand, backlit so the vapour reads, a lamp, a book, nothing else. One slow push-in, 6 seconds. The vapour is the whole shot. Moon Lilac accent on "a little damp."
+- **Caption:** "he's a little damp. I love him. #january #smallprint #winter"
+- **Recommended format:** Vertical video, 6 seconds, single-gag over one shot.
+- **Suggested audio:** Original audio: the humidifier's hum, nothing else.
+- **Production method:** Phone on a tripod, 10 minutes; CapCut 10 minutes. Cheapest post of the month.
+- **Product appears:** No.
+- **Intended emotional response:** The snort-laugh; "me and my humidifier" comments.
+- **Primary performance metric:** Shares per 1,000 reach; cost per post (target under 20 minutes, achieved).
+
+---
+
+## Day 27, Wednesday January 13: the arc is over
+
+### D27-1 We Noticed: the winter arc ended and nobody told the winter
+- **Post ID and title, series tag, content pillar:** D27-1, "We Noticed: the winter arc ended and nobody told the winter." Series S9 We Noticed (pattern commentary on self-improvement marketing; the winter arc ran Oct 1 to Dec 31 per the notes). Pillar: Entertainment.
+- **Platform:** TikTok and Reels, Wednesday evening.
+- **Exact opening hook:** Type card: "we noticed the winter arc ended on december 31st and nobody told the winter."
+- **On-screen text:** 1) "we noticed the winter arc ended on december 31st and nobody told the winter." 2) "a translation of 'lock in' season:" 3) "'lock in' = stop having fun." 4) "'become her' = buy her products." 5) "'no excuses' = one excuse: it's dark at 4:45 and the radiator is on." 6) "'92 days to change your life' = day 93 is a wednesday in january and your life is still here, which is honestly the win." 7) "ours: there was never an arc. there was a bathroom at 11pm and you were in it. that's the routine." 8) "we noticed. you noticed. the winter noticed."
+- **Visual direction:** Clean type on pastel, one accent per card (Moss Boss on the translations), 1.5 seconds each, then a 3-second shot of the brand bathroom at night with the light on and nobody in it. 18 seconds.
+- **Caption:** "the arc is over. the bathroom is still there. #wenoticed #winterarc #january"
+- **Recommended format:** Vertical video, 18 seconds, type-led deadpan list.
+- **Suggested audio:** Original audio: deadpan female voiceover, flat, one breath per card. No music.
+- **Production method:** Laptop, same day, 50 minutes.
+- **Product appears:** No (self-referential only in card 7; the bottle is not shown).
+- **Intended emotional response:** Relief and a laugh; the "day 93" send.
+- **Primary performance metric:** Shares and comments per 1,000 reach; reposts by meme accounts.
+
+### D27-2 BFRE zine, issue 1: January is a Monday
+- **Post ID and title, series tag, content pillar:** D27-2, "BFRE zine, issue 1: January is a Monday." Series S8 Picks (monthly zine carousel), Hard Copy texture. Pillar: Aspirational editorial.
+- **Platform:** Instagram carousel (8 slides); TikTok photo carousel; the PDF goes to Close Friends as a printable.
+- **Exact opening hook:** Slide 1, the cover, large serif-leaning brand type on a paper texture: "BEFORE. issue 1. january is a monday."
+- **On-screen text:** Slide 1 (cover): "BEFORE. issue 1. january is a monday." Slide 2 (contents page): "in this issue: things that are before. the nightstand. the receipt so far. anonymous, selected. picks. a page you can tear out." Slide 3 ("things that are before"): a typographic list: "the uber that's 11 minutes away. the sandwich your mom made at 5am. the three minutes in the bathroom. the text you didn't send. the first day. the mist." Slide 4 ("the nightstand"): a photographed still life with small object labels: "a glass of water, half. a book, a quarter. a hair tie, stretched. the mist. a phone, face down." Slide 5 ("anonymous, selected"): three one-line submissions from the month, anonymised and already published, set like letters to the editor. Slide 6 ("the receipt, so far"): a mock receipt in brand type with three January line items (no product line). Slide 7 ("picks"): the three weekly Picks of the month, titles only, no stills (rights). Slide 8 (back cover, the tear-out): a blank "then / now" page for her to fill in and screenshot: "then: ______. now: ______."
+- **Visual direction:** Eight 4:5 slides laid out as magazine spreads: generous white space, paper grain, a visible fold line, pastel base with one accent per page (Moss Boss on the cover, Cherry Glaze on the receipt). The nightstand page is a real photograph from the Sleepover set. AI is used only for the paper textures and a faint ink-bleed effect on the type. The bottle appears once, on the nightstand page, as one object among five, unlabeled beyond "the mist."
+- **Caption:** "issue 1. january is a monday. slide 8 is yours, fill it in. printable in close friends. #bfrezine #hardcopy #january"
+- **Recommended format:** Carousel, 8 slides, 4:5; PDF export for Close Friends.
+- **Suggested audio:** None on Instagram; licensed library track (quiet, paper-rustle textures) on the TikTok carousel.
+- **Production method:** Figma or InDesign, 4 hours including the nightstand photograph (30 minutes on set) and the AI paper textures. Reusable monthly template; issue 2 should take 2 hours.
+- **Product appears:** Yes, background prop, nightstand page only.
+- **Intended emotional response:** The pleasure of a well-made object; the urge to save and to fill in slide 8.
+- **Primary performance metric:** Saves per 1,000 reach (carousels and saves beat likes per the Axis/Metricool signal in Part 5); Close Friends requests.
+
+### D27-3 Comments Dept: what even is a prebiotic
+- **Post ID and title, series tag, content pillar:** D27-3, "Comments Dept: what even is a prebiotic and why is it in a mist." Series S10 Comments Dept, in the Behind the Bottle register. Pillar: Educational skincare.
+- **Platform:** TikTok (voiced, faceless), Reels Friday, carousel version Saturday.
+- **Exact opening hook:** Comment card: "ok what even is a prebiotic and why would I want it on my face" then spoken: "fair. a third of women in one survey didn't know either. here's the honest version."
+- **On-screen text:** 1) The comment card (real comment, handle removed; placeholder until one arrives, and it will). 2) "fair. a third of women in one survey didn't know either. here's the honest version." 3) "a prebiotic is an ingredient meant to be used by the microbes that already live on your skin. ours is formulated with [named prebiotic ingredient from the spec sheet]." 4) "what we will not tell you: that it 'restores' or 'rebalances' your microbiome. the studies that would let a finished product say that mostly don't exist yet, and the reviews that do exist call the evidence limited." 5) "what the mist does regardless: hydrates with humectants, feels cool, preps skin before moisturizer or makeup." 6) "so why include it? because we chose a formula we'd want to use, and this was in the one we chose. that's the honest answer, not a marketing one." 7) "next question. we'll answer the uncomfortable ones."
+- **Visual direction:** Overhead desk (the D19-1 table), the bottle, the spec sheet with the ingredient line highlighted in Moss Boss, a printed page of a review abstract with the word "limited" circled in pencil (the brand's own printout, no publisher logos). Brand type, Silver Shift accent. 40 seconds.
+- **Caption:** "what a prebiotic is, what we can say about ours, and what we won't. the honest version. #commentsdept #prebiotic #skincare"
+- **Recommended format:** Vertical video, 40 seconds, comment-as-hook with voiced desk answer; 6-slide carousel re-cut.
+- **Suggested audio:** Original audio: voiceover only.
+- **Production method:** Shot in the shared Behind the Bottle desk session (D19-1, D22-3), 1.5-hour edit. Script locked against the Part 5, 5.4 table and the Selfnamed documentation; the survey figure ("33% did not know what prebiotics meant," BeautyMatter via Vitabiotics) is quoted only as "a third of women in one survey."
+- **Product appears:** Yes, hero.
+- **Intended emotional response:** Respect; the rare feeling of being told the limits of a claim by the people selling it.
+- **Primary performance metric:** Saves per 1,000 reach and follow conversion; comment quality (questions, not jokes) as the signal that the trust lane is working.
+
+---
+
+## Day 28, Thursday January 14: nostalgia, 2002 to 2014
+
+### D28-1 Picks: the sleepover scene
+- **Post ID and title, series tag, content pillar:** D28-1, "Picks: the sleepover scene." Series S8 BFRE Picks (weekly still), pegged to the Pinterest Predicts 2027 "Slumber Squads" signal (beauty and self-care sleepover searches up 275%). Pillar: Beauty culture.
+- **Platform:** Instagram carousel (4 slides); TikTok photo carousel.
+- **Exact opening hook:** Slide 1: "the sleepover scene is where every film about women finally tells the truth."
+- **On-screen text:** Slide 1: "the sleepover scene is where every film about women finally tells the truth." Slide 2 (licensed still): "one film: 2004. a grown woman hosts the neighborhood girls, there is a dance in the living room, and nobody is performing for anyone. it's the only scene in the film where she's actually thirteen." Slide 3: "one song: the one they dance to (you know it; we can't play it). one object: a hairbrush used as a microphone." Slide 4: "one line: 'the best skincare is four people on one bed.' BFRE picks, week 5. pinterest says sleepovers are the 2027 trend. we say they never left."
+- **Visual direction:** Four 4:5 slides in the zine grammar. Slide 2 candidate to clear: the apartment dance scene in 13 Going on 30 (2004), inside the 2002 to 2014 band; fallback: any cleared still of two or more women on a bed from the same band, slide 2 rewritten. Film grain, Moss Boss accent on "truth."
+- **Caption:** "the sleepover scene always tells the truth. pinterest says slumber squads are 2027. they never left. BFRE picks, week 5. #bfrepicks #sleepover #film"
+- **Recommended format:** Carousel, 4 slides, 4:5.
+- **Suggested audio:** None on Instagram; licensed library track (bright, early-2000s pop pastiche, instrumental) on TikTok. The film's song is referenced in text only.
+- **Production method:** Laptop, 45 minutes once cleared; rights log in the first comment.
+- **Product appears:** No.
+- **Intended emotional response:** Nostalgic warmth; "tag the hairbrush microphone."
+- **Primary performance metric:** Saves per 1,000 reach; follows attributed to Picks.
+
+### D28-2 The 2009 counter / the 2027 counter
+- **Post ID and title, series tag, content pillar:** D28-2, "The 2009 counter / the 2027 counter." Editorial diptych (Hard Copy texture; flash-lit still life). Pillar: Aspirational editorial.
+- **Platform:** Instagram carousel (2 slides) and Reels (a 2-frame cut); TikTok photo carousel.
+- **Exact opening hook:** Slide 1, small type in the corner of a flash-lit still life: "the 2009 counter."
+- **On-screen text:** Slide 1: "the 2009 counter." Slide 2: "the 2027 counter." Reels version adds a third card: "fewer things. same bathroom. (the sister banging on the door is now a text that says 'u up')."
+- **Visual direction:** Slide 1: a recreated 2009 bathroom counter photographed with a hard on-camera flash and the slight green cast of the era: a flat iron with a scorched cord, a translucent body-spray can (label removed), a tin of lip balm, a chunky digital camera, a hair clip, a lip gloss that doubled as everything. No faces, no brands. Slide 2: the brand's bathroom counter now, soft daylight, three objects: a glass of water, a plain moisturizer tub (label away), a hair tie. The BFRE bottle is deliberately absent so the diptych reads as culture, not an ad; the type is the only brand presence. Print grain and a visible paper edge on both. The Reels cut is a hard cut between the two stills with a flash pop, 8 seconds.
+- **Caption:** "2009 to 2027. fewer things. same bathroom. #hardcopy #2009 #bfre"
+- **Recommended format:** Carousel, 2 slides, 4:5; Reels 8 seconds.
+- **Suggested audio:** Reels: original audio, a single camera flash whine and recharge. No music.
+- **Production method:** Prop sourcing from thrift (one afternoon, shared with D24-1), 40-minute shoot, 30-minute edit. No AI.
+- **Product appears:** No.
+- **Intended emotional response:** The small gut-punch of a decade; a save.
+- **Primary performance metric:** Saves per 1,000 reach; profile visits.
+
+### D28-3 The listing video
+- **Post ID and title, series tag, content pillar:** D28-3, "The listing video." Direct product (the honest TikTok Shop listing video, posted to feed as itself). Pillar: Direct product marketing.
+- **Platform:** TikTok (feed and Shop listing), Reels; Stories with the link.
+- **Exact opening hook:** Spoken, no music, over the bottle on a plain surface: "this is the video we use as our shop listing. thirty seconds. no music. what it is, what it does, what it doesn't."
+- **On-screen text:** 1) "the listing video. 30 seconds. no music." 2) "what it is: a prebiotic face mist. 100 mL. formulated with [named prebiotic ingredient]. [if the spec sheet confirms: fragrance-free. alcohol-free.]" 3) "what it does: hydrates with humectants. feels cool. preps skin before moisturizer or makeup. refreshes at 3pm." 4) "what it doesn't: set makeup for a number of hours (not tested). treat acne or anything medical (we won't say that). replace moisturizer (put moisturizer on after)." 5) "how to use: clean skin, one pass, count to ten, moisturizer. or before makeup. or at your desk." 6) "that's the listing. the comments are open, including the rude ones."
+- **Visual direction:** The bottle on a pale surface in daylight, a single slow 180-degree rotation on a turntable, then a hand demonstrates one pass on the back of a hand, then the bottle again. No type animation beyond the brand cards; no accent colour this time, pure base system. Small "no filter, no retouch" label on the hand shot. 32 seconds.
+- **Caption:** "the shop listing, posted as a post. what it is, what it does, what it doesn't. link in bio. #facemist #skinprep #bfre"
+- **Recommended format:** Vertical video, 32 seconds, static-camera product listing with voiceover.
+- **Suggested audio:** Original audio: voiceover, room tone, the spray. No music, as stated in the hook.
+- **Production method:** 30-minute tabletop shoot (turntable, daylight), 45-minute edit. Final claims pass against the Selfnamed spec sheet; the "what it doesn't" card is mandatory and is the reason the post exists.
+- **Product appears:** Yes, hero.
+- **Intended emotional response:** The calm of plain information; "finally, a listing that reads like a person wrote it."
+- **Primary performance metric:** TikTok Shop clicks and orders; link taps. Cost per order, not engagement.
+
+---
+
+## Day 29, Friday January 15: the half-month receipt
+
+### D29-1 The Receipt: January, so far
+- **Post ID and title, series tag, content pillar:** D29-1, "The Receipt: January, so far." Series S1 The Receipt (monthly tentpole; the Wrapped-style card stack now runs as a receipt, year-round). Pillar: Entertainment.
+- **Platform:** Instagram carousel (6 slides) first, then a TikTok screen-record scroll of the same cards with a voiceover.
+- **Exact opening hook:** Slide 1: "YOUR JANUARY RECEIPT (first fifteen days)."
+- **On-screen text:** Slide 1: "YOUR JANUARY RECEIPT (first fifteen days)." Slide 2: "resolutions purchased: 6. returned: 4. store credit: 'february.'" Slide 3: "times you said 'I'm not drinking this month,' then 'it's a special occasion': 3. (it was a tuesday. twice.)" Slide 4: "mornings the radiator woke you up drier than the wine did: 11." Slide 5: "routines still standing: 1. the three-minute one, because you were already in the bathroom." Slide 6: "subtotal: tired. tax: it's dark at 4:45. total: honestly fine. screenshot, fill in yours, send it to your january twin."
+- **Visual direction:** The Wrapped-style card stack rebuilt as a till receipt: a long pale card with perforated edges, monospaced numerals in brand type, one accent per card (Cherry Glaze on the totals). Slide 6 has blank underscores so it can be screenshotted and filled in. TikTok version: a thumb scrolls the receipt on a phone screen on a pastel desk while a deadpan voice reads it. No product line item this month (the December edition carried the one and only).
+- **Caption:** "your january receipt, first fifteen days. slide 6 is blank on purpose. send it to your january twin. #thereceipt #january #bfre"
+- **Recommended format:** Carousel, 6 slides, 4:5; TikTok 20-second screen-record with voiceover.
+- **Suggested audio:** TikTok: original audio, deadpan voiceover and a receipt-printer sound on each card. The Spotify Wrapped "Audio Twin" audio of early December is expired; the "twin" word in the CTA carries the memory without the sound.
+- **Production method:** Laptop. Receipt template in Figma (reusable monthly), 1 hour; TikTok screen-record and voice, 30 minutes.
+- **Product appears:** No.
+- **Intended emotional response:** The "subtotal: tired" laugh; the urge to fill in slide 6.
+- **Primary performance metric:** Shares per 1,000 reach and comments tagging a friend; count of filled-in slide 6 screenshots reposted to Stories.
+
+### D29-2 Sleepover, part 3: the pass-around
+- **Post ID and title, series tag, content pillar:** D29-2, "Sleepover, part 3: the pass-around." Series S6 Sleepover (cutdown from the pilot shoot). Pillar: Beauty culture.
+- **Platform:** Instagram Reels first (Friday night), TikTok Saturday.
+- **Exact opening hook:** Type over a bottle changing hands on a bed: "things that happen at a skincare sleepover, part 3: the pass-around."
+- **On-screen text:** 1) "things that happen at a skincare sleepover, part 3: the pass-around." 2) "the one product everyone has to try, right now, before the mask." 3) "the zero-step girl, eyes closed, being misted against her will. she is smiling." 4) "the nine-step girl asking what's in it. (we'll tell her on the account. she's not listening anyway.)" 5) "nobody asks what it costs. that's how you know it's a sleepover."
+- **Visual direction:** Cutdown from the pilot rushes: warm practical light, pastel bedding, the Moss Boss throw. Beats: the bottle handed across the bed, the zero-step girl's eyes-closed mist (shot from the side, the veil backlit by the lamp), the nine-step girl turning the bottle to read it, a wide shot of all three laughing. The bottle is handled once and then set back on the nightstand; no one explains it to camera. 18 seconds.
+- **Caption:** "part 3. the pass-around. nobody asked what it costs. #sleepover #girlhood #bfre"
+- **Recommended format:** Vertical video, 18 seconds, short-film cutdown with beat captions.
+- **Suggested audio:** Chris Rainbow "Be Like a Woman" via the commercial library if available (see D22-2); otherwise a licensed library track (warm, soft-rock texture) under the room laughter.
+- **Production method:** Edit only: 1.5 hours from the pilot rushes.
+- **Product appears:** Yes, background prop, one pass-around moment as the series rule allows; never a pitch.
+- **Intended emotional response:** Warmth and the "we do this" recognition.
+- **Primary performance metric:** Saves and follows per 1,000 reach; Stories replies.
+
+### D29-3 Three words on the bottle
+- **Post ID and title, series tag, content pillar:** D29-3, "Three words on the bottle." Mist literacy (S7 register, glossary format). Pillar: Educational skincare.
+- **Platform:** Instagram Reels first (type animation, saveable), TikTok same day.
+- **Exact opening hook:** Type card: "three words on the back of your bottles, explained in 20 seconds. no quiz."
+- **On-screen text:** 1) "three words on the back of your bottles, explained in 20 seconds. no quiz." 2) "humectant: pulls water toward itself and holds it on skin. glycerin is the famous one. a mist is mostly this." 3) "emollient: softens and fills in the gaps between skin cells. the 'smooth' feeling in a cream." 4) "occlusive: sits on top and slows water from leaving. the reason moisturizer goes on after a mist, not instead of it." 5) "a mist is the first word. your moisturizer is the other two. that's the whole relationship."
+- **Visual direction:** Type-led animation: each word lands large in brand type with a small animated diagram built in After Effects or Figma (water droplets drawn toward a word; a smooth fill; a thin lid closing). Pastel base, Moon Lilac accent on the definitions. The bottle appears in the final card only, small, beside a moisturizer tub (label away). 22 seconds.
+- **Caption:** "humectant, emollient, occlusive. a mist is the first one. your moisturizer is the other two. #skincare #ingredients #bfre"
+- **Recommended format:** Vertical video, 22 seconds, type animation glossary.
+- **Suggested audio:** Original audio: a calm voiceover reading the three definitions; a soft tick on each word.
+- **Production method:** Laptop, 1.5 hours for the animation template (reusable for future glossary episodes).
+- **Product appears:** Yes, background prop, final card only.
+- **Intended emotional response:** The quiet satisfaction of finally understanding a label.
+- **Primary performance metric:** Saves per 1,000 reach; retention above 23%.
+
+---
+
+## Day 30, Saturday January 16: the long weekend
+
+### D30-1 BEFORE, page 34: the nightstand
+- **Post ID and title, series tag, content pillar:** D30-1, "BEFORE, page 34: the nightstand." Editorial (Hard Copy magazine page; a single styled still with print texture). Pillar: Aspirational editorial.
+- **Platform:** Instagram feed (4:5 still) and a 6-second Reels loop; Pinterest pin (the Hard Copy signal is Pinterest-native).
+- **Exact opening hook:** Small running header at the top of the page, magazine style: "BEFORE / page 34 / the nightstand."
+- **On-screen text:** 1) Running header: "BEFORE / page 34 / the nightstand." 2) Caption block at the bottom in small serif-leaning type: "saturday, 9:40am. a glass of water, finished for once. a book, a quarter in. a hair tie. the mist. the phone is in the other room, which is the whole point of the page."
+- **Visual direction:** A real photograph from the Sleepover set, morning light: nightstand, water glass, book, hair tie, the BFRE bottle, a wedge of pillow. Laid out as a single magazine page with a page number, a thin rule, a paper texture (AI texture only) and a slight scan curve at the gutter. One accent, a Soft Butter paper tone; otherwise base system. Reels version is a 6-second slow push on the page with a page-turn at the end.
+- **Caption:** "page 34. the phone is in the other room. #hardcopy #bfre #saturday"
+- **Recommended format:** Still, 4:5; Reels 6 seconds; Pinterest pin 2:3.
+- **Suggested audio:** Reels: original audio, one page turn.
+- **Production method:** 20-minute still-life shoot (or a frame from the D27-2 nightstand session), 40-minute layout. Reusable "page" template for future editorial stills.
+- **Product appears:** Yes, background prop, one object among five.
+- **Intended emotional response:** Calm aspiration; the morning she wants.
+- **Primary performance metric:** Saves per 1,000 reach; Pinterest saves; profile visits.
+
+### D30-2 4% of the year
+- **Post ID and title, series tag, content pillar:** D30-2, "4% of the year." Series S11 Small Print (loading-bar callback). Pillar: Entertainment.
+- **Platform:** TikTok and Reels, Saturday mid-morning.
+- **Exact opening hook:** Type card with a loading bar at 4%: "it's january 16th. the year is 4% over."
+- **On-screen text:** 1) "it's january 16th. the year is 4% over." 2) "I have done 0% of it." 3) "the bathroom routine, however, is at 100%." 4) "we are not the same. she is carrying us."
+- **Visual direction:** The brand loading bar, Moon Lilac fill, three states: 4%, 0% (an empty bar with a tiny "pending" label), 100% in Moss Boss. The 100% card sits over a 2-second shot of the brand bathroom shelf in daylight (no bottle in frame; the shelf is the character). 8 seconds.
+- **Caption:** "4% of the year. 100% of the bathroom. #smallprint #january #bfre"
+- **Recommended format:** Vertical video, 8 seconds, loading-bar gag.
+- **Suggested audio:** Original audio: a soft progress chime on 100%, silence elsewhere.
+- **Production method:** Laptop, 20 minutes with the template.
+- **Product appears:** No.
+- **Intended emotional response:** The small laugh of someone who also has done 0% of the year.
+- **Primary performance metric:** Shares per 1,000 reach.
+
+### D30-3 The liquids bag
+- **Post ID and title, series tag, content pillar:** D30-3, "The liquids bag." Direct product (long-weekend travel peg: Jan 16 opens the MLK weekend; the TSA 3-1-1 rule caps carry-on liquids at 3.4 oz / 100 mL per container). Pillar: Direct product marketing.
+- **Platform:** TikTok and Reels, Saturday 7am (airport hour); Stories with the link.
+- **Exact opening hook:** Spoken over a clear quart bag on a counter: "the carry-on limit for liquids is 100 mL. our bottle is 100 mL. that is not a coincidence, and this is the entire post."
+- **On-screen text:** 1) "carry-on liquids limit: 100 mL per container. ours: 100 mL." 2) "not a coincidence." 3) "it goes in the bag. the bag goes in the tray. you go through the thing with your arms up." 4) "then on the plane, when the air does what plane air does: eyes closed, one pass, moisturizer after. the person in 14C will not notice. (she will.)" 5) "100 mL. exactly the limit. have a good long weekend."
+- **Visual direction:** A clear quart bag on a pale counter, filled one item at a time by a hand: a travel toothpaste, a lip balm, a mini moisturizer (label away), then the BFRE bottle, which fits with visible room to spare. A quick cut to a plane window with a tray table down (own or licensed footage) and a hand doing one pass toward the camera, backlit by the window. Brand type, Silver Shift accent on "100 mL." 18 seconds.
+- **Caption:** "100 mL is the carry-on limit. ours is 100 mL. the whole post. link in stories. #travel #facemist #bfre"
+- **Recommended format:** Vertical video, 18 seconds, product fact plus demo.
+- **Suggested audio:** Original audio: the zip of the bag, airport ambience from a licensed library, the spray on the plane.
+- **Production method:** 20-minute counter shoot, licensed plane b-roll or a frame from any team member's real flight (no faces of strangers), 45-minute edit. Fact check: the 3-1-1 rule is TSA's published standard; say "100 mL" and "3.4 oz," nothing more specific about any airline.
+- **Product appears:** Yes, hero.
+- **Intended emotional response:** The satisfied "oh, that's smart" of a design choice that respects her life.
+- **Primary performance metric:** Link taps and Stories sticker taps; TikTok Shop clicks. Cost per order.
+
+---
+
+## Production batching for Days 16 to 30 (so the 45 posts cost about four shoot sessions)
+
+1. **Performer session, one afternoon in the week of Dec 28** (three paid friends of the brand, the brand bathroom set and one apartment): D20-3 three-ways demo, D21-3 refresh demo, D22-1 night-out 0%, D26-2 desk mist (or a separate office visit), D18-1 and D25-1 Keep Smiling faces, D17-1 0% prep beats. About four hours.
+2. **Behind the Bottle desk session, one afternoon** (one table, the spec sheet, a black card, a macro lens, a turntable): D19-1 private label, D22-3 nozzle test, D27-3 prebiotic, D18-2 and D25-2 overheads, D28-3 listing video, D29-3 final card. About three hours.
+3. **Prop and still-life session, one afternoon** (thrift props, a flash, a nightstand): D24-1 and D28-2 the 2009 counter, D26-3 humidifier, D27-2 and D30-1 nightstand page, D23-2 reference pack shot for the render, D16-1 and D16-2 counter b-roll. About three hours.
+4. **Overhead kit session, one hour:** D24-3 Sunday reset kit plus a spare "plane kit" for Stories on Jan 15.
+5. **Edit-only from existing rushes:** D22-2 and D29-2 Sleepover cutdowns (pilot footage), D17-1 airport b-roll (licensed).
+6. **Laptop-only, under 40 minutes each:** every Small Print (D17-2, D18-3, D19-3, D21-2, D23-3, D25-3, D26-3, D30-2), every Anonymous (D16-2, D19-2, D23-1, D26-1), both We Noticed (D17-3, D27-1), the Receipt (D29-1), the three Picks (D16-3, D20-2, D28-1, pending clearance), the award-season timeline (D21-1).
+
+**Standing checks before any post goes out:** the morning tracker (creators in the last 7 days and WoW%) for any named sound; the Selfnamed spec sheet for every product-adjacent line; the rights log for every still; the "no faces, no fake UGC" rule for every AI render; and the real-comment rule for every Comments Dept episode (placeholders in this document are swapped for actual comments, or the episode waits).

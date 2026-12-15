@@ -374,3 +374,276 @@ Primary: saves and follows per 1,000 reach (lifestyle); the Dash Social 2.9% Ins
 
 **Risk notes**
 Body image: never a body or weight comparison, faces and routines only, and the brand never writes "you look younger now" even when the comments do. AI-aging is banned. The 2014 photo needs a release even from a friend. Do not imply skincare caused anything. If a submitted "then" photo includes another person, crop or decline.
+
+---
+
+### P06. The Basket for the friend who says she's "fine" (S12 The Basket)
+
+**Objective**
+First lifestyle post with the product in frame, as one object among six. Saves, Stories link taps on the companion Story, and the first audience baskets tagging BFRE.
+
+**Evidence**
+In-window (press-verified scale, no in-window post URL): "#burrbasket has racked up 39,500 videos, with the most-viewed clips posted after Nov. 8"; the trend moved from couples to "best friends, sisters, moms and even coworkers" (Totally the Bomb; Yahoo Shopping); named a lead December trend (Archyde; SocialPilot). Background, URL verified: Target's Dec 2024 brand post "girlhood is making a burr basket for your long distance bestie" (copy reference); @christmas.dreaming's Nov 2025 basket tags Tatcha and Slip, so premium skincare is already native to the format; a creator formula from the snippets is cozy throw, warm socks, mug, warm scent, baked treat; an "asmr making my best friend a burr basket" discover page exists. Cautionary: a Dexerto story about a faked $500 basket (date unconfirmed). Pinterest Predicts 2027 (Dec 8) frames the season as care performed offline ("Slumber Squads", "The Great Offline").
+
+**Insight**
+"I'm fine" is the most-sent lie in the group chat, and a basket is how she answers it without making her friend talk.
+
+**Platform and format**
+TikTok and Reels. 22 seconds, 9:16. Overhead build, hands only, one item per beat.
+
+**Hook**
+Text at 0:00: "a brr basket for the friend who says she's 'fine.'"
+Alternate: "she said she's fine. so."
+
+**Script / storyboard** (22 seconds, overhead locked-off, each item placed by hand with a label typed in)
+- 0:00 to 0:02. Empty basket on a pastel cloth. Text: "a brr basket for the friend who says she's 'fine.'"
+- 0:02 to 0:05. Socks. Label: "socks (she's not fine)"
+- 0:05 to 0:08. Candle. Label: "the candle she keeps saying she'll buy"
+- 0:08 to 0:11. Mug and a cocoa sachet. Label: "a mug, because tea is a conversation she doesn't have to have"
+- 0:11 to 0:14. The mist, laid on its side in the tissue, label facing up. Label: "the mist, because she will not drink water but she will spray it"
+- 0:14 to 0:17. A paperback and a claw clip. Label: "something to hold that isn't her phone"
+- 0:17 to 0:20. A folded handwritten note, opened to camera: "you don't have to text back." No label.
+- 0:20 to 0:22. Moss Boss ribbon tied; finished basket; type label: "for the friend who's 'fine.'"
+Pacing: three seconds per item, equal screen time, the mist gets no more than any other object.
+
+**Visual direction**
+Overhead, soft top light, pastel tissue (base), one accent: the Moss Boss green ribbon. Real hands (the director's or a paid friend's), no faces, no price tags. Reference in words: a care package photographed for a zine, not a haul.
+
+**Audio**
+Original, ASMR-forward: tissue, ribbon, the candle lid, the note unfolding; a warm acoustic library track under at low level.
+
+**Caption**
+"for the one who's 'fine.' #brrbasket #burrbasket #girlhood"
+Pinned comment: "if you make one and the mist is in it, tag us. we repost with your permission only."
+
+**Product presence**
+One item of six, three seconds, label facing up, no price, no spoken line. Claims check: "she will not drink water but she will spray it" is a joke about habit, not a hydration claim; if the team feels it edges toward one, swap to "the mist, for the 8am she's going to pretend was fine." Spec-neutral.
+
+**Production method**
+4 hours: one hour props, one hour overhead shoot (Shoot B), two hours edit. Reusable: overhead rig, the label style, the basket cloth for "the kit" series.
+
+**Variants**
+A (hook): "a brr basket for the friend who's going home to her hometown ex."
+B (ending): the last item is a prepaid brunch receipt with a note: "you're not fine, and that's fine."
+
+**Success metric and kill/scale threshold**
+Primary: saves per 1,000 reach; Stories link taps on the companion Story (the product lane). Secondary: the count of audience baskets tagging BFRE over 14 days. Scale: at 3x the provisional median, "the kit" variants (the plane kit, the wedding-weekend kit) within 72 hours. Judged partly as product: a low-engagement post with link taps is kept (6.3).
+
+**Risk notes**
+Faked-basket backlash (Dexerto): everything real, nothing implausibly expensive. Reads as an ad if the bottle gets a close-up: equal time per item, no hero shot. "She's fine" can read as glib about mental health: the note card carries the care, and the post never jokes about therapy or medication. No competitor products in the basket.
+
+---
+
+### P07. It's not your foundation, it's the ten seconds before it (S2 / S7)
+
+**Objective**
+The first demonstration with commercial intent. Show one honest, single-variable comparison on real skin, say what was not tested, and earn saves and "where do I buy" DMs.
+
+**Evidence**
+Background, URL verified: the blame-reframe hook "Your makeup isn't mid- you're prep is" (@moodiescorpio, likely 2025 by video ID; metrics not accessible); Dr. Althea 345 posts credited with "fixed my patchy foundation" under #skinprep (TikTok discover); BYOMA's Milky Toner under-foundation hack (@byoma Dec 2024; @klaudiasyd "easiest way to blend your base", Jul 2026); Thayers' creator hack became an official Milky Mist (E! Online). In-window, press-verified without URLs: Lightreel's November 2026 report logged a BYOMA Milky Toner post "in which nine creators used the same makeup-blending hack." Context: "skin prep" is a named 2026 TikTok trend (New Engen); Refinery29 flags routine fatigue; Rhode's Toni Bravo repost lists "under makeup as a hydrating skin prep" (June 2025). Caveat: no in-window face-mist demo with metrics exists in the notes.
+
+**Insight**
+She blames the foundation when the problem is the surface it landed on, and she would rather fix the surface than buy another foundation.
+
+**Platform and format**
+TikTok (demo) and Reels. 16 seconds, 9:16. Half-face method, macro, one real paid participant, same light and lens on both sides.
+
+**Hook**
+Text at 0:00: "it's not your foundation. it's the ten seconds before it."
+Alternate: "your makeup isn't mid. your prep is." (the creator's structure; use only as a test variant, not the lead)
+
+**Script / storyboard** (16 seconds)
+- 0:00 to 0:02. Macro of a cheek with a visible dry patch (real, consented). Text: "it's not your foundation. it's the ten seconds before it."
+- 0:02 to 0:05. Left cheek: her usual moisturiser pressed in, then foundation tapped on. Text: "left: moisturiser, then foundation."
+- 0:05 to 0:09. Right cheek: two sprays of the mist (bottle enters frame, label readable), a five-count shown as "wait 5", then the same moisturiser, then the same foundation. Text: "right: mist, then the same moisturiser, then the same foundation."
+- 0:09 to 0:13. Split-screen macro, both cheeks, same magnification, same light. Text: "same light. same lens. no retouching."
+- 0:13 to 0:16. Pull back, she shrugs. Text: "how long it lasts: we don't know. we haven't run a wear test. this is 9am."
+VO (real voice) runs under 0:02 to 0:16: "same moisturiser, same foundation, one side misted first. no retouching. we haven't tested how long it lasts. we're telling you what we can see at nine in the morning."
+
+**Visual direction**
+Macro lens, soft daylight-balanced key, neutral backdrop, honest skin. Accent: Soft Butter on the text. The bottle is in frame for three seconds at the spray. Reference in words: a lab bench shot by a fashion photographer.
+
+**Audio**
+Real VO, low library bed, the spray hiss kept.
+
+**Caption**
+"it's not the foundation. it's the ten seconds before it. one face, one morning, same moisturiser, same base, one side misted first, no retouching. #skinprep #patchyfoundation #makeupprep"
+Pinned comment: "what we can't tell you: how many hours it holds. we haven't tested it. what we can: it's the step before. it is not a setting spray."
+
+**Product presence**
+Hero at 0:05 to 0:09 and in the split. Claims check: shows one person, one morning; states "no retouching"; explicitly disclaims wear time (guardrail: no untested makeup-hold hours); no "smoother", "longer", "hydrates" wording. **[SPEC]** No ingredient line is needed here; if one is added later ("formulated with humectants"), it must match the Selfnamed INCI. Honesty gate: if the difference is not visible on camera at the edit, the post is not published and P08 takes the slot.
+
+**Production method**
+5 hours: two hours of Shoot A (macro, locked tripod), three hours edit. Reusable: the macro set-up for P10 and future half-face tests. AI: none.
+
+**Variants**
+A (hook): "patchy foundation isn't a foundation problem."
+B (ending): no shrug; she says to camera, "that's it. that's the video."
+
+**Success metric and kill/scale threshold**
+Primary: saves; retention above 23%. Secondary (product): link taps, "where do I buy" DMs. Scale: at 3x median, "the half-face test" with two more friends within 72 hours; at 5x with shares above median, a Reels re-cut in 48 hours and a Comments Dept. episode from the best comment.
+
+**Risk notes**
+It is a product post in week two, so the voice must survive it (the shrug, the disclaimer). Claims drift is the main risk: "fixes", "saves", "lasts" are banned. The participant's dry skin is shown with her consent and never mocked. The comparison is against nothing but itself; no competitor named or implied. The lead hook is BFRE's own line so the post does not read as a lift of a creator's.
+
+---
+
+### P08. Is it a mist or a setting spray? (S10 / S7)
+
+**Objective**
+Resolve the category confusion plainly, define the product by what it is not, and earn comments and saves from women who own three spray bottles.
+
+**Evidence**
+In-window, URL verified: @lordthivi "Rating viral drugstore setting sprays from least to most fav" (Nov 19; a recurring series for her, part 2 dated June 1); ONE/SIZE's Powder Melt Soft Matte Setting Spray launch post (Dec 3) with the category's claim register ("Up to 14-hour wear") and staggered availability. Background: the category-confusion hook "they said it's a face mist but it can be a setting spray too?!" (@bintadytama); Tatcha positions its mist as "Hydrator & Finishing Spray"; the setting-spray-versus-pepper-spray gag's discover page shows "about 8.8M likes" (pre-window), so the spray bottle is already a recognised comedic prop. Consumer strings from the retrieval pass: "superfine", "melt everything together", "over makeup to add moisture and glow". The evaporation discourse (Zeichner via Marie Claire; Dr. Lüdtke, Aug 12, 2026) is the "water" half of the answer.
+
+**Insight**
+She owns three spray bottles and is not sure which does what, and nobody tells her plainly because the confusion sells.
+
+**Platform and format**
+TikTok first, Reels re-cut two days later. 20 seconds, 9:16. Voiced, faceless: three objects on the desk set.
+
+**Hook**
+Text at 0:00: "is it a setting spray? no. is it water? also no."
+Alternate: "three bottles. one question. which one are you actually holding."
+
+**Script / storyboard** (20 seconds, overhead desk set)
+- 0:00 to 0:03. Three objects in a row: a glass of water, a plain unbranded bottle with a Moss Boss paper label reading "setting spray", the BFRE bottle. Text: "is it a setting spray? no. is it water? also no."
+- 0:03 to 0:08. Hand taps the plain bottle. VO: "a setting spray is a film former. its job is to hold makeup in place, and the good ones tell you a number of hours they tested." Text: "setting spray: holds. tested in hours."
+- 0:08 to 0:12. Hand taps the glass. VO: "water is water. spray it and it evaporates, and dermatologists have said for years that on its own that can leave skin feeling tighter." Text: "water: evaporates."
+- 0:12 to 0:18. Hand taps BFRE; two-second insert of the real mist cloud. VO: "ours is the step before. you spray it on clean skin, you put your moisturiser on, then your makeup. it does not set anything. we haven't tested how long makeup lasts over it, so we won't say." **[SPEC]** If the spec sheet confirms humectants, add after "the step before": "it's water with humectants in it." Text: "mist: the step before. not a setter."
+- 0:18 to 0:20. Text: "next question."
+
+**Visual direction**
+Overhead, pastel surface, three objects, one accent (the Moss Boss paper label). No branded setting spray, ever; the prop is a plain bottle. Reference in words: a museum label for three ordinary objects.
+
+**Audio**
+Real voice, low library bed.
+
+**Caption**
+"not a setting spray. not water. the step before. #settingspray #facemist #skinprep"
+Pinned comment: "if you want hold, buy a setting spray. the good ones tested it. ours is for before. different job."
+
+**Product presence**
+Hero. Claims check: "dermatologists have said" is a paraphrase of documented discourse, attributed generally, not a BFRE clinical claim; no hours, no "hydrates for", no "non-sticky" unless true; "humectants" only behind the spec gate, fallback is to omit the line. "The step before" must match the spec sheet's intended use (a leave-on toner-type mist).
+
+**Production method**
+3 hours: 30 minutes on the desk set (Shoot C), one hour VO, 90 minutes edit. Reusable: the three-object overhead for future Comments Dept. answers.
+
+**Variants**
+A (hook): "we get asked this every day: is it a setting spray?"
+B (ending): VO adds, "if you want hold, buy a setting spray. seriously."
+
+**Success metric and kill/scale threshold**
+Primary: comments per 1,000 reach (beauty culture); saves. Secondary: reply-to-follow. Scale: at 3x median, a Comments Dept. episode from the top comment within 72 hours.
+
+**Risk notes**
+Generosity toward the setting-spray category is the point (the Tower 28 factual-reply model), not a weakness. Showing any branded spray would break rule 3 of the approval checklist. The water paraphrase stays general and unattributed to a named doctor. Keep "it does not set anything" as a plain fact so no reviewer can later say BFRE implied hold.
+
+---
+
+### P09. Behind the Bottle: what a 100 mL mist actually costs (S7 Behind the Bottle)
+
+**Objective**
+Build trust by showing the seam first: what goes into the price, that BFRE is private label, and why the bottle is 100 mL. Saves, profile visits and follow conversion.
+
+**Evidence**
+Background, retailer reviews: Tatcha complaints "cluster around the 40ml bottle size relative to the price" (MakeupAlley; DermFND); Caudalie's listing reviewed at 30 mL (Lookfantastic); Rhode Glazing Mist is listed in Part 5 at $30 for 80 mL; Tower 28 sells a Jumbo/refill SKU. IndexBox names "premiumization and private label" as category drivers. Dieux put its chemist on TikTok (Inc). Eyepatch-gate exposed three brands sharing one supplier (Huda Kattan; the Glow Recipe "Touché" reply), pre-window. In-window: the cake-pop "script" discourse shows the audience rewards the account that shows the seam; Volume's Dec 10 tracker logged @ginaseooo (96K followers) at "43x their usual views" on a plain talking-head explainer and flagged "expert stitch" formats; EADV 2026 found "nearly 95% of viral TikTok videos about Korean skincare and glass skin contained at least one potentially misleading claim" (Yahoo Health), so honesty is a differentiator. Sprout: 33% of Gen Z expect to watch more long-form in 2027.
+
+**Insight**
+She suspects the bottle costs more than the formula and would trust the first brand that says so out loud.
+
+**Platform and format**
+TikTok: 55-second voiced desk post, 9:16. Instagram: seven-slide zine carousel, 4:5. Reels: a 30-second cut.
+
+**Hook**
+Text at 0:00: "we make one product. here's what it costs to make, and why we didn't sell you 40 mL of it."
+Alternate: "a skincare brand isn't supposed to tell you this. part 1."
+
+**Script / storyboard** (55 seconds, overhead desk, hands, the bottle, the spec sheet with confidential rows masked by a Soft Butter sticker)
+- 0:00 to 0:04. Text as the hook. Hands set the bottle down.
+- 0:04 to 0:12. VO: "the bottle and the pump are a line item. so is the formula. so is the lab that fills it, the box, the shipping, the retailer's cut if there is one, and the ads if there are any." Hands lay out: empty bottle, pump, vial, flat box, shipping label. Labels type in: "bottle + pump / formula / filling / box / shipping / retail / marketing".
+- 0:12 to 0:22. VO: "we're private label. a specialist manufacturer makes the formula; we chose it, specced it and named it. a lot of brands you love work this way and don't say so. we're saying it on day one because someone would find out on day nine." Text: "private label. said out loud."
+- 0:22 to 0:35. VO: "we won't give you the exact numbers. that's between us and our manufacturer. here's the shape of it." A pastel bar graphic, segments labelled by name, no values. Text: "the shape, not the numbers." **[FINANCE]** The relative segment sizes must reflect BFRE's real cost structure; if that is not known by Dec 27, cut this beat.
+- 0:35 to 0:45. VO: "one of the most common complaints about mists in the reviews we read is the size for the price. thirty millilitres, forty, eighty. you ration it. a mist you ration is a mist you stop using. so we did a hundred." Text: "100 mL so you stop rationing."
+- 0:45 to 0:52. VO: "what it isn't: it isn't medical grade, that's not a real category for a mist. it isn't a probiotic. it won't fix your barrier in a weekend; we don't have data that says that and we're not going to pretend." Text, three lines struck through: "medical grade / probiotic / barrier fix in a weekend".
+- 0:52 to 0:55. Text: "ask us the uncomfortable ones in the comments. we'll answer."
+Carousel: title; the line items; "private label, said out loud"; the shape graphic; the 100 mL reason; what it isn't; ask us.
+
+**Visual direction**
+Overhead desk, base pastel surface, printed spec sheet partly visible, hand-drawn arrows in Moss Boss ink as the accent. Zine texture on the carousel (Hard Copy). Reference in words: a magazine's "how it's made" spread, photographed on the maker's own desk.
+
+**Audio**
+Real voice, no music or a barely audible bed.
+
+**Caption**
+"we make one product. private label, said out loud. 100 mL because a mist you ration is a mist you stop using. ask us the uncomfortable ones. #behindthebottle #skincare #privatelabel"
+Pinned comment: "yes, we'll name the manufacturer if they're ok with it. we're asking."
+
+**Product presence**
+Hero, as the subject of transparency. Claims check: no efficacy; the "what it isn't" beat uses the 5.4 language; 100 mL is a fact; size comparisons stay nameless ("thirty, forty, eighty"); no margin or price stated. **[CONTRACT]** The private-label statement and any naming of Selfnamed require the user's go-ahead and a check of the manufacturing agreement before posting.
+
+**Production method**
+5 hours: two hours of Shoot C, one hour script and spec check, two hours edit. Reusable: desk set, line-item props, the struck-through "what it isn't" card.
+
+**Variants**
+A (hook): "a skincare brand isn't supposed to tell you this. part 1."
+B (ending): "part 2 is the ingredient list, line by line, including the boring ones."
+
+**Success metric and kill/scale threshold**
+Primary: saves; retention above 23%; profile visits and follows from the post (educational). Part 5 (8.3) predicts this out-saves everything else; test that. Scale: at 3x median, Part 2 (the ingredient list) within 72 hours.
+
+**Risk notes**
+The cost graphic will be screenshotted and misread: label it "the shape, not the numbers" and keep it proportionally honest or cut it. "Most brands sell you 40" (the Part 5 phrasing) is not verified as "most"; the brief uses the sizes the notes actually recorded. Private-label sameness (8.2) is why this exists: say it before someone else does. Cake-pop lesson applies in reverse: showing the seam yourself is the only version of this story the audience rewards.
+
+---
+
+### P10. The evaporation argument, conceded and answered (S7 Behind the Bottle)
+
+**Objective**
+Pre-empt the single most repeated expert objection by agreeing with it, then state the formulation facts and the usage rule. Saves, retention, and replies from estheticians and dermatologists.
+
+**Evidence**
+Background, documented across years: Dr. Joshua Zeichner via Marie Claire, a water-based mist evaporating takes surface water with it, "which can actually lead to dryness"; Dr. Shuba Dharmana, unless a spray contains humectants "it's not worth the money and the time"; Klairs, mists need occlusives "or your face mist may have the opposite effect"; a Well+Good dermatologist, "I can't remember the last time I recommended a facial mist to a patient"; counter-evidence, a Charlotte Tilbury mist reviewer: it "took away that 'tight' feeling". 2026 fuel: Dr. Patricia Lüdtke's Aug 12, 2026 heatwave warning that misted water "evaporates quickly in open air, triggering transepidermal water loss" and that any mist should be followed by moisturiser. In-window: Volume's @ginaseooo 43x signal on a plain explainer. Claim architecture from the product notes: humectant-backed hydration is supported; "prevents TEWL" and "locks in hydration for X hours" are not.
+
+**Insight**
+She has heard "mists dry you out" from someone she trusts and would rather hear a brand agree than argue.
+
+**Platform and format**
+TikTok talking post, faceless (hands, the bottle, a glass of water, the back of a hand), 32 seconds, 9:16. Reels re-cut.
+
+**Hook**
+Text at 0:00: "dermatologists say face mists can dry you out. they're right."
+Alternate: "the most common thing a dermatologist says about mists, and we agree with it."
+
+**Script / storyboard** (32 seconds, desk set)
+- 0:00 to 0:03. Glass of water, paper towel, the back of a hand. Text as the hook.
+- 0:03 to 0:10. Plain water sprayed on the back of the hand; a ten-second drying time-lapse compressed to three seconds. VO: "spray plain water on skin and let it sit. as it evaporates it can take some of your skin's own surface water with it. that's the tight feeling. dermatologists have said it for years, and a few said it again during last summer's heatwave." Text: "plain water: evaporates. tight."
+- 0:10 to 0:22. Second hand. The mist, then moisturiser pressed in. VO: "so, two things. one: **[SPEC]** ours is formulated with humectants, ingredients whose job is to hold water on skin rather than let it leave; the names are on screen. two: we tell you to put moisturiser on after. a mist is not the last step. it's the step before." Text: "**[SPEC: humectant INCI names from the Selfnamed sheet]**" then "ours: mist, then moisturiser. always."
+- 0:22 to 0:30. VO: "what we won't say: that it locks anything in, or that it prevents water loss. we haven't measured that. what we can say is what's in it and how to use it." Text, struck through: "locks in hydration / prevents TEWL".
+- 0:30 to 0:32. Text: "moisturiser after. that's the whole trick."
+
+**Visual direction**
+Desk set, base pastel, accent Dreamy Cerulean on the water text. Two-second insert of the real mist cloud. Reference in words: a science-class demo that happens to be beautifully lit.
+
+**Audio**
+Real voice, very low library bed, the spray hiss kept.
+
+**Caption**
+"they're right: plain water can dry you out. here's what we did about it, and what we still won't claim. #facemist #skincaretips #behindthebottle"
+Pinned comment: "the full ingredient list is in the bio link, every line, including the boring ones."
+
+**Product presence**
+Hero. Claims check: allowed, "formulated with humectants to hold water on skin" and "follow with moisturiser" (5.2, lane 1), both behind the spec gate with the fallback "we tell you to put moisturiser on after" alone; banned on screen, "prevents TEWL", "locks in", any hours, and the lane's internal name "the mist that doesn't dry you out", which is a comparative outcome claim and never appears in copy. No dermatologist named on screen.
+
+**Production method**
+3 hours: Shoot C time (the drying time-lapse is real), VO, edit. Reusable: the hand-and-water set-up for future objection answers.
+
+**Variants**
+A (hook, attributed in caption to the Well+Good piece if used): "a dermatologist said 'I can't remember the last time I recommended a mist.' fair."
+B (ending): "if you remember one thing: moisturiser after."
+
+**Success metric and kill/scale threshold**
+Primary: saves; retention above 23%; profile visits. Secondary: replies from makers (estheticians, MUAs, derms), logged by hand. Scale: at 3x median, a Comments Dept. episode on the top objection within 72 hours.
+
+**Risk notes**
+Tone must stay on the dermatologists' side; this is agreement, not rebuttal. Humectant names must match the INCI exactly or the beat is cut. Any slip toward "hydrates for hours" or "repairs your barrier" fails the 5.4 pass. Do not stitch or duet a dermatologist's video without permission; the argument is paraphrased.
