@@ -56,7 +56,7 @@ The one GRWM-specific format trend trackers dated to late Oct/Nov 2026 is **"GRW
 
 **Get Unready With Me (GURWM) — examples found, dates not confirmed in window**
 - @kimberlykimpena "get unready with me!!! #getunreadywithme #grwm #nightroutine" — snippet shows 181.4K likes, 1,386 comments — [TikTok](https://www.tiktok.com/@kimberlykimpena/video/7561853756858584351).
-- @laurentiby "Get unready with me after girls night out…… #gurwm #nightroutine" — snippet shows 32.4K likes, 140 comments — [TikTok](https://www.tiktok.com/@laurentiby/video/7630521777931816206). (Video ID 7630… is numerically later than the Nov 2026 Huss video ID 7694…? No — it is earlier; treat date as unconfirmed.)
+- @laurentiby "Get unready with me after girls night out…… #gurwm #nightroutine" — snippet shows 32.4K likes, 140 comments — [TikTok](https://www.tiktok.com/@laurentiby/video/7630521777931816206). (Video IDs 7561…/7630… are numerically earlier than the Nov 13, 2026 Huss video ID 7694…, so both GURWM posts likely predate the window — INFERENCE; treat dates as unconfirmed.)
 - #getunreadywithme cited at 965.8M TikTok views in a ~3-year-old marketing piece (outdated) — [Open Influence](https://openinfluence.com/get-ready-to-build-authentic-connections-with-audiences-through-the-grwm-trend/); creator analysis of GURWM drivers (undated) — [Wearisma](https://www.wearisma.com/get-unready-with-me-trend-top-influencers/).
 - YouTube Shorts GURWM examples: [Get Unready with Me #grwm](https://www.youtube.com/watch?v=9SIJsvQ_SvM); [Get UNREADY With Me! #lifewithharp](https://www.youtube.com/shorts/E76q_CCVegk).
 
